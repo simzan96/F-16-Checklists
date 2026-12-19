@@ -1,45 +1,1077 @@
-<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#1c2023"><link rel="apple-touch-icon" href="icon-192.png"><title>Checklist F-16: F-16</title><style>
-:root{--bg:#eef1f4;--p:#fff;--t:#17202a;--m:#66727e;--g:#12833f;--l:#dde3e8;--a:#0b6bcb}
-@media(prefers-color-scheme:dark){:root{--bg:#0d1218;--p:#171f28;--t:#e9eef3;--m:#93a1ae;--g:#4ade80;--l:#26313c;--a:#5ab0ff;color-scheme:dark}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.5 system-ui,sans-serif}
-main{max-width:720px;margin:auto;padding:14px 14px calc(40px + env(safe-area-inset-bottom))}
-header{position:sticky;top:0;z-index:1;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--l)}
-h1{font-size:1.45rem;margin:6px 0 10px}h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--m);margin:24px 4px 8px}
-progress{appearance:none;width:100%;height:8px;border:0;border-radius:8px;overflow:hidden;background:var(--l)}
-progress::-webkit-progress-bar{background:var(--l)}progress::-webkit-progress-value{background:var(--g);transition:width .25s}progress::-moz-progress-bar{background:var(--g)}
-header span{color:var(--m);font-size:.9rem}
-button{font:inherit;cursor:pointer;background:var(--p);color:var(--a);border:1px solid var(--l);border-radius:999px;min-width:36px;min-height:36px;padding:0 12px}
-a.m{display:flex;align-items:center;gap:12px;background:var(--p);color:var(--t);padding:16px;margin:8px 0;border-radius:14px;border-left:4px solid var(--a);text-decoration:none;box-shadow:0 1px 4px #0002}
-a.m::after{content:"›";margin-left:auto;font-size:1.5rem;color:var(--m)}a.m small{margin-left:auto;color:var(--m)}a.m small+*{margin:0}a.m:has(small)::after{margin-left:0}
-a.m:active{transform:scale(.98)}
-.s{background:var(--p);border-radius:12px;padding:12px;margin:6px 0;box-shadow:0 1px 3px #0001}
-.s:has(input:checked){opacity:.6}
-.r{display:flex;gap:10px;align-items:flex-start}label{flex:1;display:flex;gap:12px}
-input[type=checkbox]{width:24px;height:24px;flex:none;margin:0;accent-color:var(--g)}
-input:checked+span{color:var(--g);text-decoration:line-through}
-summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0;color:var(--m)}
-.h{margin:10px 0 0;padding-top:8px;border-top:1px solid var(--l);color:var(--m)}
-.h img,details img{display:block;max-width:100%;max-height:340px;margin:8px auto 0;border-radius:8px}
-[hidden]{display:none}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}a.m{flex-direction:column;align-items:flex-start;gap:4px;margin:0;padding:14px;min-height:84px}a.m::after{content:none!important}a.m b{font-weight:600;line-height:1.25}a.m small{margin:0}
-</style></head><body><main><div id="v"></div></main><script>
-const P=[{"id": "avvio", "g": "Voli", "t": "Avviamento e taxi", "k": "c", "s": [["Prima dell'avviamento", [["0-0", "Luci esterne: MASTER NORM, ANTI-COLL 1-4, POSITION STEADY, WING/TAIL BRT, FUSELAGE OFF, FORM 100%, AR 0%", 25, ""], ["0-1", "IFF: manopola CNI su BACKUP", 26, ""], ["0-2", "Pannello FUEL: MASTER FUEL su MASTER (guardia chiusa), ENG FEED su NORM", 26, "Lasciare ENG FEED su OFF può causare guasti all'impianto carburante in volo."], ["0-3", "ELEC: MAIN PWR su BATT", 26, "Si accendono la caution ELEC SYS e le luci FLCS RLY, MAIN GEN, STBY GEN."], ["0-4", "TEST: tieni FLCS PWR TEST su TEST, poi rilascia", 26, "Tieni premuto il mouse. Si accendono FLCS PMG, ACFT BATT TO FLCS e le quattro FLCS PWR; FLCS RLY si spegne."], ["0-5", "AUDIO1 e AUDIO2: COMM1 e COMM2, MSL e THREAT a ore 12; INTERCOM al massimo; ILS acceso", 26, ""], ["0-6", "UHF di backup: funzione BOTH, modo come da briefing (es. MNL 273.525 a Gunsan)", 27, "Finché CNI è su BACKUP è l'unica radio disponibile. COMM1 deve essere fuori da OFF."], ["0-7", "Luci cockpit se servono; AIR SOURCE su NORM", 27, "Se AIR SOURCE non è su NORM compare la caution EQUIP HOT."], ["0-8", "ANTI-ICE su ON (non AUTO)", 27, "Serve per il test che farai più avanti."]]], ["Avviamento motore", [["1-0", "MAIN PWR da BATT a MAIN PWR", 33, "Errore comune: avviare in BATT. Il generatore principale non va in linea."], ["1-1", "Chiudi il tettuccio e bloccalo con lo spider giallo", 33, "Tieni il clic destro sull'interruttore canopy fino in fondo, poi porta lo spider verso l'esterno: parte l'ECS e si spegne CANOPY."], ["1-2", "Controlla throttle in CUTOFF, poi JFS su START2", 33, "Clic destro = START2 (usa entrambi gli accumulatori, consigliato al freddo). Clic sinistro = START1: un solo accumulatore, 50% di successo ma hai un secondo tentativo."], ["1-3", "Luce JFS RUN accesa, SEC spenta (circa 20% RPM): throttle su IDLE", 33, "L'RPM sale da solo fino al 25% prima di avanzare il throttle."], ["1-4", "Monitora motore: HYD/OIL PRESS spenta a 30-35%, FTIT sotto 750 °C", 33, "HOT START: FTIT oltre 750 °C o in salita rapida → CUTOFF subito, attendi 200 °C con JFS acceso, poi di nuovo IDLE. Se HYD/OIL resta accesa con olio sotto 15 psi, spegni il motore."], ["1-5", "A regime: fuel flow 700-1700 PPH, ugello oltre 94%, HYD A e B a ore 12, 3 luci carrello verdi", 34, "JFS si spegne a circa 55% RPM; ENGINE e STBY GEN a circa 60%; MAIN GEN circa 10 s dopo."], ["1-6", "Test FIRE & OHEAT, MAL & IND LTS e PROBE HEAT", 34, "Premendo FIRE & OHEAT: ENG FIRE, OVERHEAT, MASTER CAUTION. MAL & IND: tutte le luci e voce. PROBE HEAT su TEST: la luce lampeggia; poi OFF."], ["1-7", "Ground crew: rimozione spina EPU; poi EPU su OFF e di nuovo NORM", 35, "Menu ATC, pagina Ground, sulla frequenza Ground. Usa il clic destro: il sinistro attiva l'EPU. Il test EPU/GEN a 80% RPM è facoltativo (freno di parcheggio tolto, ruote sui tacchi, freni sui pedali)."]]], ["Sistemi e radio", [["2-0", "AVIONICS POWER: MMC, ST STA, MFD, UFC, GPS, DL accesi", 35, "MIDS resta OFF."], ["2-1", "Quando compare il DED: INS su ALIGN NORM", 35, "Circa 4 minuti con EGI, 8 sugli altri blocchi. Non muovere l'aereo."], ["2-2", "SNSR: FCR acceso, RDR ALT su STBY; pod se caricati", 35, "Il pod FLIR richiede 8-15 minuti di raffreddamento: accendilo presto."], ["2-3", "Regola il sedile; controlla che l'INS stia allineando", 36, ""], ["2-4", "HUD acceso (rotella SYM), F-ACK, reset MASTER CAUTION e FLCS RESET", 36, "Un fault FLCS all'avvio è comune. Pulisci anche la MFL con OSB 3 nella pagina TEST del MFD. Non resettare la MC senza sapere perché si è accesa."], ["2-5", "IFF MASTER su STBY, CNI su UFC", 36, ""], ["2-6", "Carica il DTC: pagina DTE del MFD, LOAD (OSB 3)", 36, "Fallo prima di impostare le radio: il DTC può sovrascrivere i preset."], ["2-7", "COM1 su Ground (preset 2), COM2 su preset 15", 37, "Premi COM1 o COM2 sull'ICP, digita il numero, ENTR. Controlla nella pagina CNI."]]], ["Controlli e setup", [["3-0", "Muovi stick e pedali, poi FLCS BIT", 38, "Tutti gli interruttori FLT CONTROL in basso. La luce RUN verde resta accesa durante il test; se compare FAIL ripetilo."], ["3-1", "Test DIGITAL BACKUP, poi rimettilo OFF", 38, "Si accende DBU; muovi i comandi e verifica."], ["3-2", "Trim: verifica TRIM/AP DISC e aghi centrati", 38, "In DISC il trim sullo stick non deve muovere nulla. Torna su NORM, prova e ricentra."], ["3-3", "Se previsto rifornimento: test AIR REFUEL", 38, "OPEN: RDY blu. Premi DISC sullo stick: DISC ambra per 3 s, poi RDY. Richiudi."], ["3-4", "SEC check: ENG CONT su SEC, poi PRI", 39, "Ruote sui tacchi, freni sui pedali. In SEC: MASTER CAUTION e SEC accese, ugello sotto 5%. In PRI: ugello oltre 94% e luci spente. Richiudi la guardia."], ["3-5", "Aerofreni: apri e richiudi", 40, "2 s per aprire, 6 per chiudere."], ["3-6", "TWA POWER; CMDS: RWR, JMR, CH, FL su ON; MODE come da briefing", 40, "Deve accendersi GO."], ["3-7", "Carrello: CAT I/III secondo il carico, ANTI-SKID, 3 verdi", 40, ""], ["3-8", "RWR: SYS TEST, test MSL LAUNCH, poi HANDOFF", 40, "HANDOFF abilita il diamond float: senza, l'RWR non ti avvisa correttamente."], ["3-9", "DED: ALOW MSL FLOOR 14000, TACAN 75X, ILS 110.30, BINGO 3000", 41, "ALOW: dobber giù fino a MSL FLOOR, 14000 ENTR. T-ILS: 75 ENTR, poi dobber su e 11030 ENTR. BINGO: LIST, 2, 3000 ENTR."], ["3-10", "FUEL QTY SEL: controlla e lascia su NORM", 41, "TEST: aghi 2000, totalizzatore 6000. Fuori da NORM non ricevi avvisi BINGO e TRAPPED FUEL."], ["3-11", "PFLD senza fault; EPU fuel 95-102%", 42, ""], ["3-12", "ALIGN lampeggia nell'HUD: INS su NAV", 42, ""], ["3-13", "Luci da taxi: TAXI, ANTI-COLL, WING/FUS BRT", 42, ""], ["3-14", "ANTI-ICE: OFF, verifica calo FTIT, poi AUTO", 42, "La FTIT deve scendere di almeno 10° (in BMS circa 40°). Conta la variazione, non il valore."], ["3-15", "OBOGS su BIT (dopo 2 min di IDLE); leva verde ON", 42, "OXY LOW si accende per 10 s."], ["3-16", "HMCS acceso e allineato in COARSE", 43, "Ideale attendere 15 min. LIST, 0, HMCS, SEQ; M-SEL su COARSE. Sovrapponi le croci, premi Cursor Enable, tieni ferma la testa fino ad \"Align OK\", poi M-SEL."], ["3-17", "Arma il sedile, NWS inserito, freni; chiedi di togliere i tacchi (t, 2)", 45, ""], ["3-18", "Ottieni QNH, vento e pista (ATIS 120.225)", 46, ""]]], ["Taxi ed EOR", [["4-0", "Chiedi a Ground l'autorizzazione al taxi; luce carrello TAXI", 47, "Non muoverti senza clearance."], ["4-1", "Avanza e prova subito i freni", 47, ""], ["4-2", "Rulla: max 25 kt dritto, 10 kt in curva, fino a EOR South (RWY 36)", 47, "A sinistra sul raccordo Papa. Evita di frenare di continuo: rischio hot brakes."], ["4-3", "Parcheggia in EOR: luce carrello OFF, ANTI-COLL STEADY", 48, "Controlli finali: armamento, boresight FLIR, TGP."], ["4-4", "Controlla le maniche a vento; passa a Tower (preset 3) e dichiarati pronto (t t 1)", 49, ""], ["4-5", "Verso hold short: luce carrello LANDING, ANTI-COLL 1-4 FLASH", 49, ""]]]]}, {"id": "decollo", "g": "Voli", "t": "Decollo", "k": "c", "s": [["Decollo", [["5-0", "Autorizzazione ricevuta: allineati sulla pista", 52, ""], ["5-1", "Motore e luci di avviso OK; RDR ALT ON, IFF NORM, visiera giù", 52, ""], ["5-2", "Conosci la velocità di rotazione (qui circa 125 kt)", 52, "Dipende dal peso: circa 165 kt a pieno carico. Calcolala con WDP."], ["5-3", "Freni premuti, 90% RPM, controlla i motori, rilascia; MIL e poi AB", 55, "Stacca il NWS il prima possibile (entro 80 kt) e correggi leggero con i pedali."], ["5-4", "A VR tira dolcemente: gun cross sui 10°, mai oltre 14°", 55, "Usa la gun cross (asse fusoliera), non il FPM. Oltre 14° rischi di strisciare l'ugello."], ["5-5", "Salita positiva: carrello su, prima di 300 kt; togli l'AB per tempo", 55, "Carrello bloccato: 3 verdi e luce della leva spente. Se la leva resta accesa, resta sotto 300 kt."], ["5-6", "Departure (preset 4): Report Airborne", 55, ""]]]]}, {"id": "visual", "g": "Voli", "t": "Atterraggio visual", "k": "c", "s": [["Avvicinamento (20-10 NM)", [["v0", "Allineati alla pista (TACAN o a vista), 2000 ft, meno di 300 kt", "82", "Aerofreni se serve rallentare."], ["v1", "Approach: richiedi unrestricted approach (t t t 6)", "83", "Ricevi il QNH: impostalo."], ["v2", "A 10 NM: Tower (preset 3), Request Landing (t t 2)", "83", ""]]], ["Finale (9-6 NM)", [["v3", "Carrello giù sotto 300 kt, 3 verdi", "83", "Flap automatici. Compare la staffa AOA nell'HUD."], ["v4", "Aerofreni aperti, FPM sulla soglia, linea -2,5°", "85", "PAPI: 2 bianche e 2 rosse. Più rosse = sei basso."], ["v5", "AOA 11-13° regolata con il motore", "85", "FPM sopra la staffa: veloce, riduci. Sotto: lento, dai motore."], ["v6", "Report on Final (t t 4)", "85", ""]]], ["Contatto", [["v7", "Flare leggera: FPM al centro della staffa (13°), motore IDLE", "86", ""], ["v8", "Aerobraking tenendo 13°", "86", "Non tirare troppo: strisci ugello e aerofreni."], ["v9", "A 80-90 kt appoggia il muso, poi freni", "86", "NWS solo sotto 70-80 kt."]]]]}, {"id": "ils", "g": "Voli", "t": "Atterraggio ILS", "k": "c", "s": [["Preparazione (oltre 10 NM)", [["i0", "Approach: unrestricted approach (t t t 6), imposta QNH", "133", ""], ["i1", "T-ILS: TACAN 75 ENTR, ILS 11030 ENTR, CRS 356 ENTR", "133", "Valori di Gunsan RWY 36. Bandiere rosse LOC/GS sull'ADI = frequenza errata."], ["i2", "ILS acceso (manopola ILS su AUDIO 2)", "133", ""], ["i3", "CMD STRG selezionato (0 M-SEL)", "133", "Facoltativo: guida nell'HUD."], ["i4", "EHSI: tasto M fino a PLS/TCN o PLS/NAV, CRS 356", "133", ""]]], ["Localizzatore", [["i5", "Volo livellato sotto il sentiero; porta l'FPM sul cue CMD STRG", "135", "Il sentiero si intercetta sempre dal basso."], ["i6", "A 10 NM: Tower, Request Landing (t t 2); controlla il vento (DCS destra)", "135", ""]]], ["Sentiero (6-9 NM)", [["i7", "Barra glideslope al centro: carrello giù (sotto 300 kt) e aerofreni", "135", ""], ["i8", "Tieni le barre centrate e il cue nell'FPM, AOA 11-13°", "136", "Ogni tacca vale 2,5°."], ["i9", "Report on Final (t t 4); pista in vista: atterra come in visual", "136", ""]]]]}, {"id": "overhead", "g": "Voli", "t": "Atterraggio overhead", "k": "c", "s": [["Ingresso", [["o0", "Request Overhead Approach (t t t 3); a 10 NM Tower, t t 2", "86", "Contatta Tower prima del break."], ["o1", "Initial: 300 kt, 1500 ft AGL, asse pista", "86", ""]]], ["Break e sottovento", [["o2", "Break a 180° (Gunsan 36: a sinistra), report t t 5", "87", "Da solo: quando la soglia opposta sparisce sotto il muso. Senza report non arriva l'autorizzazione."], ["o3", "Sottovento 176°, 230-200 kt, carrello giù, ala sulla pista", "87", ""]]], ["Base e finale", [["o4", "Perch (bordo anteriore dell'ala sulla soglia): riduci e vira scendendo", "87", "Circa 11° AOA; un beep occasionale è normale."], ["o5", "Finale: aerofreni, PAPI, on speed; poi come in visual", "88", ""]]]]}, {"id": "dopo", "g": "Voli", "t": "Rientro e spegnimento", "k": "c", "s": [["Dopo l'atterraggio", [["d0", "Libera la pista, oltre le hold line chiudi gli aerofreni", "89", ""], ["d1", "Ground (preset 2), rulla in EOR, luce carrello OFF", "89", ""], ["d2", "Luci: ANTI-COLL 1 FLASH, POSITION BRT, FUSELAGE OFF, FORM 100%", "89", ""]]], ["Parcheggio", [["d3", "Parcheggia; tacchi (t 2) ed EPU safe (t 1)", "89", ""], ["d4", "Spegni l'avionica, poi throttle CUTOFF", "89", ""], ["d5", "Apri il tettuccio, MAIN PWR OFF", "89", ""]]]]}, {"id": "lgb", "g": "Armi", "t": "Bombe laser (LGB)", "k": "c", "s": [["Prima del volo", [["lgb0", "Codice laser della bomba = codice del TGP", "183", "Il codice della bomba si imposta nel LOADOUT e non si cambia in volo. Il codice del TGP: LIST, 0, 5, prima riga, ENTR."]]], ["Sistemi (prima dell'IP)", [["lgb1", "A-G, MASTER ARM su ARM (SIM = la bomba non cade)", "185", ""], ["lgb2", "FCR a sinistra, HSD a destra; TGP su un altro tasto MFD", "186", "Il TGP parte in STBY: con A-G si sveglia e guarda lo steerpoint."], ["lgb3", "Pagina LASER (LIST 0 5): LASER A-G su CMBT", "186", "Ogni tasto ICP con la riga selezionata alterna TRNG e CMBT. Solo il laser combat guida la bomba."], ["lgb4", "Laser auto-start 12 s (Paveway II) o 20 s (Paveway III)", "186", ""], ["lgb5", "Interruttore LASER del pannello MISC su ARM", "186", "Su OFF la bomba cade senza guida. Nell'HUD: L fissa = armato, L lampeggiante = emette."], ["lgb6", "SMS: GBU-12, release SINGLE, arming delay 4.58 s", "186", "CNTL (OSB 5), AD1 (OSB 19)."], ["lgb7", "TGP: N/M da CNTL (OSB 5, OSB 18) per coordinate e riferimento nord", "186", ""], ["lgb8", "Cursor Zero (OSB 10), TMS giù, WIDE", "186", "Cancella ogni slew prima di iniziare, altrimenti i sensori guardano fuori bersaglio."]]], ["Ingresso", [["lgb9", "Seleziona lo steerpoint del bersaglio, vira in finale", "187", ""], ["lgb10", "TGP SOI (DMS giù), TMS su: stabilizza a terra", "187", "Il laser spara solo se il TGP è SOI."], ["lgb11", "NARO (OSB 3); WHOT/BHOT/TV con OSB 6", "187", ""], ["lgb12", "Misura con il laser: primo scatto del grilletto", "189", "Vale solo se davanti alla distanza c'è L."], ["lgb13", "SMS su CCRP (MSL STEP se serve)", "177", "Ignora il primo cue (loft) se voli livellato."]]], ["Rilascio", [["lgb14", "Consenso: tieni il pickle poco prima del cue di livello", "177", "Non tenerlo premuto troppo in anticipo."], ["lgb15", "Trim sul lato dell'ala da cui è partita la bomba", "191", "Il TGP evidenzia la stazione successiva."], ["lgb16", "Vira verso l'ala senza pod (qui sinistra)", "191", "Una virata dal lato del pod lo copre con la cellula."], ["lgb17", "A 12 s all'impatto la L lampeggia: tieni il cursore sul bersaglio", "191", "Spostarlo troppo fa mancare la bomba."]]], ["Dopo", [["lgb18", "TMS giù, WIDE, Cursor Zero (OSB 10)", "192", "La prossima bomba parte dall'ala opposta."]]]]}, {"id": "mav", "g": "Armi", "t": "Maverick (AGM-65)", "k": "c", "s": [["Prima del volo", [["mav0", "Alimenta i missili con anticipo (3 min di spin-up)", "212", "Batteria: 60 minuti senza video, 30 con video, cumulativi. Spegnili quando non servono."]]], ["Boresight (facoltativo, utile con il TGP)", [["mav1", "A-G, MASTER ARM su SIM, FCR/TGP a sinistra e WPN/HSD a destra", "214", "Senza SIM o ARM e missile disingabbiato il WPN è nero. Disingabbia con UNCAGE sulla manetta."], ["mav2", "Scegli la stazione 3 sul TGP (step arma)", "215", "Va fatto per ogni binario, non per ogni missile."], ["mav3", "TGP SOI: scegli un edificio isolato e TMS su", "215", "Scegli un edificio riconoscibile anche nel WPN."], ["mav4", "SOI al WPN, croce sullo stesso edificio, TMS su, poi OSB 20 (BSGT)", "216", "Si evidenzia per un attimo."], ["mav5", "Ripeti sulla seconda stazione", "216", "Disingabbia prima il missile."], ["mav6", "Verifica: sopra la stazione compare \"C\"", "218", "\"I\" = boresight incompleto, \"S\" = missile slaved."], ["mav7", "TMS giù, WIDE, Cursor Zero (OSB 9)", "219", ""]]], ["Ingresso e lancio", [["mav8", "MASTER ARM su ARM, alimenta i missili prima del bersaglio", "219", ""], ["mav9", "Scegli il modo con OSB 2 o CURSOR ENABLE", "213", "PRE: dal TGP/FCR. VIS: con il TD box nell'HUD. BORE: croce nell'HUD sul bersaglio."], ["mav10", "PRE: TGP, TMS su sul bersaglio; il lock passa al WPN", "219", "Non serve trasferire il SOI al WPN."], ["mav11", "Controlla: caret nel MLE, croce di puntamento ferma nel keyhole", "221", "Croce lampeggiante = tiro non valido, il missile mancherà. TMS destra rifiuta e riprova."], ["mav12", "Limiti: sotto Mach 1,2, bank 30°, picchiata 60°, roll 30°/s, G da 0,5 a 3", "213", "Il Maverick spara sempre, anche fuori limiti."], ["mav13", "Pickle, poi allontanati dal bersaglio", "220", "È lento: riprendi il bersaglio e ripeti."]]]]}, {"id": "lgbx", "g": "Armi", "t": "Laser: varianti e problemi", "k": "g", "s": [["Se qualcosa non va", [["lgbx0", "La bomba non guida", "184", "Controlla il codice, CMBT, LASER su ARM, TGP SOI e nuvole sopra il bersaglio. Solo L davanti alla distanza è conferma."], ["lgbx1", "Il bersaglio è dietro un edificio", "191", "Sgancia e poi sposta il cursore quando si libera la visuale."]]], ["Varianti", [["lgbx2", "Lancio in loft a bassa quota", "192", "Inserisci le coordinate con N (2) ed E (6), poi sale a 500 ft e 500-550 kt. Cattura dopo il rilascio."], ["lgbx3", "Illuminare per un compagno (buddy lasing)", "194", "Imposta il suo codice, cattura il bersaglio e lasa a mano con il primo scatto prima dell'impatto."], ["lgbx4", "Seguire il laser di un altro (LST)", "195", "Codice nella riga LST di LIST 0 5, OSB 20 oppure MAN RNG/UNCAGE: LSRCH, DETECT, LTRCK."]]]]}, {"id": "nav", "g": "Guide", "t": "Navigazione", "k": "g", "s": [["Rotta", [["n0", "Andare allo steerpoint successivo", "68", "Frecce ▲▼ sull'ICP. Metti il tadpole dentro l'FPM."], ["n1", "Cambiare steerpoint in automatico", "69", "ICP STPT, DCS destra: AUTO. DCS sinistra torna a CNI (compare una A)."], ["n2", "Vedere vento e deriva", "69", "Pagina CNI, DCS destra. Se l'FPM esce dall'HUD: DRIFT C/O (rimetti NORM prima di atterrare)."], ["n3", "Vedere la rotta dall'alto", "68", "HSD sull'MFD: OSB 1 centra, OSB 19/20 zoom."], ["n4", "Salire risparmiando carburante", "70", "MIL, a 350 kt cabra e mantieni 350 kt. Oltre 14000 ft altimetro su 29.92 / 1013."], ["n5", "Riscaldare il G (G warm-up)", "69", "Una virata di 90° a 3-5 G e una a 5-7 G, 400-425 kt."]]], ["Strumenti", [["n6", "Usare il TACAN sull'HSI", "70", "T-ILS sull'ICP, canale ENTR (Gunsan 75X). Modo TCN, CRS per centrare il CDI."], ["n7", "Seguire lo steerpoint sull'HSI", "71", "Modo NAV (tasto M sull'EHSI)."], ["n8", "Modificare le coordinate di uno steerpoint", "71", "Pagina STPT, DCS giù fino a LAT. Prima il punto cardinale (2=N, 6=E), poi le cifre, ENTR."], ["n9", "Inserire l'autopilota", "72", "AP destro ALT HOLD, sinistro STRG SEL. Richiede carrello su, AOA sotto 15°, ALT FLAPS non in EXTEND. Il motore resta manuale."], ["n10", "Arrivare in orario (TOS)", "72", "CRUS (5), DCS destra fino a TOS, M-SEL. L'HUD mostra ETA; regola la velocità al suolo."], ["n11", "Controllare carburante e sbilanciamento", "70", "Indicatore sulla console destra. Se si vede rosso sugli aghi, controlla ENG FEED."]]]]}, {"id": "emerg", "g": "Emergenze", "t": "Emergenze vere", "k": "g", "s": [["Motore e impianti", [["e0", "Motore spento in volo (air start)", "59", "Throttle CUTOFF, supera l'idle detent, metti a metà. Se RPM sotto 25%: sotto 20000 ft e 400 kt, JFS START2. Dopo: JFS off, CAUTION RESET, EPU OFF poi NORM."], ["e1", "Atterraggio senza motore", "60", "Punta la pista più vicina, sgancia i carichi, circa 210 kt (7° AOA). L'EPU dura circa 10 minuti."], ["e2", "ELEC SYS accesa", "58", "CAUTION RESET sul pannello ELEC (la Master Caution non basta)."], ["e3", "Sganciare i carichi d'emergenza", "61", "Tieni premuto EMER STORES JETTISON. Carrello su."]]], ["Cabina", [["e4", "CANOPY accesa", "58", "Spingi lo spider verso l'esterno. Se resta: visiera giù, 180 kt, sedile basso, ALT FLAPS EXTEND, atterra. Se è pressione: sotto 25000 ft."], ["e5", "Eiezione", "59", "Tira la maniglia."]]], ["Carrello, freni, gomme", [["e6", "La leva carrello non scende", "77", "Premi DN LOCK REL e subito abbassa la leva."], ["e7", "Carrello non esce", "78", "Sotto 190 kt se possibile (mai oltre 300): tira ALT GEAR. Poi niente NWS; freni su CHAN 2."], ["e8", "Carrello ancora non sicuro", "78", "Non usare il cavo se manca una gamba. Apri la checklist EP Landing ufficiale: la procedura cambia secondo la gamba."], ["e9", "Gomma scoppiata", "77", "Alleggerisci, tocca sul lato opposto, correggi con rollio e NWS, fermati dritto e spegni."], ["e10", "Freni surriscaldati (HOT BRAKES)", "32", "Usa poco i freni, vai in area hot brakes, niente freno di parcheggio. EPU OFF, throttle OFF, MAIN PWR OFF."], ["e11", "Pista corta o freni deboli: cavo", "81", "Gancio giù, tocca almeno 500 ft prima del cavo, resta al centro."]]]]}, {"id": "errori", "g": "Emergenze", "t": "Errori e problemi", "k": "g", "s": [["In avviamento", [["x0", "Il JFS non parte", "28", "Con START1 capita (50%). Rimetti OFF e riprova. JFS oltre 4 minuti si surriscalda."], ["x1", "RPM fermo dopo aver mosso il throttle", "28", "Controlla calibrazione e tasto idle detent."], ["x2", "FTIT oltre 750 °C (hot start)", "30", "CUTOFF subito, JFS acceso, attendi 200 °C."], ["x3", "HYD/OIL accesa al 35% RPM", "30", "Spegni il motore; sotto 20% RPM ripeti."], ["x4", "EQUIP HOT", "30", "AIR SOURCE su NORM. Se resta dopo 1 minuto, abortisci."], ["x5", "FLCS BIT fallito", "30", "Switch FLT CONTROL tutti in basso, ripeti il BIT."]]], ["In rullaggio e in volo", [["x6", "NWS FAIL", "30", "Non inserire NWS; timone e freni."], ["x7", "ANTI-SKID accesa", "29", "ANTI-SKID OFF, BRAKE CHAN 2; conta su una frenata più lunga."], ["x8", "L'autopilota si stacca (WARN)", "72", "Controlla carrello, AOA, ALT FLAPS, TRIM/AP DISC."], ["x9", "Sbandiera ILS rossa", "133", "Frequenza errata: reinseriscila."], ["x10", "Niente autorizzazione dopo l'overhead", "88", "Non hai fatto il report break (t t 5)."]]]]}, {"id": "ded", "g": "Sistemi", "t": "DED / ICP", "k": "g", "s": [["Basi", [["u0", "Tornare alla pagina principale (CNI)", "69", "DCS a sinistra."], ["u1", "Inserire un valore", "37", "Digita sul tastierino, ENTR. DCS su/giù cambia campo."]]], ["Funzioni", [["u2", "Cambiare frequenza radio", "37", "COM1 o COM2, numero preset, ENTR."], ["u3", "Impostare TACAN o ILS", "41", "T-ILS (1), canale 75 ENTR o frequenza 11030 ENTR."], ["u4", "Impostare la quota di allarme", "41", "ALOW (2), inserisci il valore, ENTR."], ["u5", "Vedere o modificare uno steerpoint", "71", "STPT (4)."], ["u6", "Gestire il tempo sullo steerpoint", "72", "CRUS (5), DCS destra."], ["u7", "Impostare il BINGO", "41", "LIST, 2, valore (es. 3000), ENTR."], ["u8", "Allineare il casco HMCS", "43", "LIST, 0, HMCS."]]]]}, {"id": "mfdp", "g": "Sistemi", "t": "MFD: come faccio...", "k": "g", "s": [["Cambiare pagina e schermo", [["mfdp0", "Passare a un'altra pagina", "", "DMS sinistra o destra sceglie lo schermo. Il tasto in basso con il nome della pagina la attiva. Nozione generale."], ["mfdp1", "Rendere uno schermo attivo (SOI)", "186", "DMS giù. L'asterisco indica il SOI."]]], ["FCR", [["mfdp2", "Zoomare sul bersaglio", "177", "Seleziona lo steerpoint, OSB 3 per DBS2, TMS su per designare."]]], ["TGP", [["mfdp3", "Cercare il bersaglio", "187", "A-G acceso, DMS giù per SOI, TMS su per stabilizzare, OSB 3 per NARO."], ["mfdp4", "Misurare con il laser", "189", "Primo scatto del grilletto: la distanza mostra L."], ["mfdp5", "Cambiare immagine", "187", "OSB 6: WHOT, BHOT, TV."], ["mfdp6", "Annullare gli spostamenti", "186", "TMS giù, WIDE, OSB 10 (CZ)."]]], ["SMS", [["mfdp7", "Cambiare arma o modo di sgancio", "175", "MSL STEP, oppure OSB 2 (CCIP, CCRP, DTOS)."], ["mfdp8", "Sgancio in coppia", "175", "OSB 8."], ["mfdp9", "Ritardo di armamento", "175", "CNTL (OSB 5), AD1 (OSB 19), valore, poi di nuovo OSB 5."]]], ["WPN (Maverick)", [["mfdp10", "Vedere il video", "214", "MASTER ARM su SIM o ARM e UNCAGE."], ["mfdp11", "Allineare il missile al TGP", "216", "Croce sul bersaglio, TMS su, OSB 20 (BSGT)."], ["mfdp12", "Cambiare modo", "213", "OSB 2: PRE, VIS, BORE."]]], ["Altre pagine", [["mfdp13", "Caricare la missione", "36", "DTE, LOAD (OSB 3)."], ["mfdp14", "Cancellare i fault", "32", "TEST, OSB 3."], ["mfdp15", "Centrare e zoomare la mappa", "68", "HSD: OSB 1 centra, OSB 19/20 zoom."]]]]}, {"id": "mfdt", "g": "Sistemi", "t": "MFD: cosa fa ogni tasto", "k": "g", "s": [["Sullo stick", [["mfdt0", "TMS su", "187", "FCR/TGP: designa e stabilizza il sensore sul punto. TGP: segue il bersaglio. SMS: designa nel modo DTOS."], ["mfdt1", "TMS giù", "186", "Annulla tracking e stabilizzazione."], ["mfdt2", "TMS destra", "221", "Con il TGP in SOI: rifiuta il passaggio del bersaglio al Maverick."], ["mfdt3", "DMS giù", "186", "Rende attivo (SOI) lo schermo in uso."], ["mfdt4", "DMS sinistra o destra", "174", "Porta la pagina sull'MFD sinistro o destro."], ["mfdt5", "Grilletto, primo scatto", "189", "Spara il laser del TGP a mano."]]], ["Sulla manetta", [["mfdt6", "MSL STEP", "174", "Passa all'arma o al modo successivo (CCRP, CCIP, DTOS)."], ["mfdt7", "CURSOR ENABLE", "213", "Con WPN in SOI: cambia PRE, VIS, BORE."], ["mfdt8", "UNCAGE (MAN RNG)", "216", "Maverick: attiva il seeker. TGP: attiva l'LST."]]], ["FCR", [["mfdt9", "OSB 3", "177", "Zoom DBS2."]]], ["TGP", [["mfdt10", "OSB 3", "187", "WIDE o NARO."], ["mfdt11", "OSB 5", "186", "Apre CNTL: coordinate, north pointer, meterstick."], ["mfdt12", "OSB 6", "187", "WHOT, BHOT, TV."], ["mfdt13", "OSB 10", "186", "CZ: azzera lo spostamento del cursore."], ["mfdt14", "OSB 20", "195", "LST: cerca il laser di un altro velivolo."]]], ["SMS", [["mfdt15", "OSB 2", "175", "Sotto-modo di sgancio (CCIP, CCRP, DTOS) o PRE/VIS/BORE del Maverick."], ["mfdt16", "OSB 5", "175", "CNTL: ritardo e angolo di rilascio."], ["mfdt17", "OSB 8", "175", "Rilascio singolo, in coppia, ripple."], ["mfdt18", "OSB 19", "175", "AD1, ritardo di armamento (nella CNTL)."]]], ["WPN", [["mfdt19", "OSB 2", "213", "Modo PRE, VIS, BORE."], ["mfdt20", "OSB 9", "219", "CZ: azzera lo spostamento."], ["mfdt21", "OSB 20", "216", "BSGT: conferma il boresight."]]], ["TEST e DTE", [["mfdt22", "TEST OSB 3", "32", "Cancella la lista dei fault."], ["mfdt23", "DTE OSB 3", "36", "LOAD: carica il DTC."]]]]}];
-const get=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};const st=get("f16-ck"),IM=get("f16-img");
-const E=(t,a={},p)=>{const e=Object.assign(document.createElement(t),a);p&&p.append(e);return e};
-const save=()=>{try{localStorage.setItem("f16-ck",JSON.stringify(st))}catch(e){}};
-function body(d,id,text){E("p",{textContent:text},d);(IM[id]||[]).forEach(u=>E("img",{src:u,alt:"Comando"},d))}
-function render(){v.textContent="";const pg=P.find(x=>x.id==location.hash.slice(1));scrollTo(0,0);
-if(!pg){E("h1",{textContent:"F-16 BMS"},v);let g,box;P.forEach(x=>{if(x.g!=g){E("h2",{textContent:g=x.g},v);box=E("div",{className:"grid"},v)}const a=E("a",{className:"m",href:"#"+x.id},box);E("b",{textContent:x.t},a);if(x.k=="c"){const all=x.s.flatMap(s=>s[1]);E("small",{textContent:all.filter(i=>st[i[0]]).length+" / "+all.length},a)}});
-const l=E("label",{textContent:"Importa immagini (.json) "},E("p",{},v)),f=E("input",{type:"file",accept:".json"},l),m=E("p",{},v);f.style.cssText="width:auto;height:auto";
-f.onchange=async()=>{try{const t=await f.files[0].text();if(!Object.values(JSON.parse(t)).every(a=>a.every(u=>u.startsWith("data:image/"))))throw 0;localStorage.setItem("f16-img",t);location.reload()}catch(e){m.textContent="File non valido o spazio insufficiente."}};return}
-const hd=E("header",{},v);E("a",{href:"#",textContent:"← Menu"},hd).style.color="var(--t)";E("h1",{textContent:pg.t},hd);
-const all=pg.s.flatMap(s=>s[1]);let n,bar;const upd=()=>{const d=all.filter(a=>st[a[0]]).length;bar.value=d;n.textContent=d+" di "+all.length+" "};
-if(pg.k=="c"){bar=E("progress",{max:all.length},hd);n=E("span",{},hd);const r=E("button",{textContent:"Azzera"},hd);r.onclick=()=>{if(r.textContent=="Azzera"){r.textContent="Confermi?";setTimeout(()=>r.textContent="Azzera",3000);return}all.forEach(a=>delete st[a[0]]);save();render()}}
-pg.s.forEach(([name,items])=>{E("h2",{textContent:name},v);items.forEach(([id,t,p,h])=>{const s=E("div",{className:"s"},v),ref=p?" (p. "+p+")":"";
-if(pg.k=="g"){const d=E("details",{},s);d.className="g";E("summary",{textContent:t},d);body(d,id,h+ref);return}
-const row=E("div",{className:"r"},s),l=E("label",{},row),x=E("input",{type:"checkbox",checked:!!st[id]},l);x.onchange=()=>{st[id]=x.checked;save();upd()};E("span",{textContent:t+ref},l);
-if(h||IM[id]){const b=E("button",{textContent:"?",ariaLabel:"Spiegazione"},row),d=E("div",{className:"h",hidden:true},s);body(d,id,h);b.onclick=()=>d.hidden=!d.hidden}})});
-if(bar)upd()}
-addEventListener("hashchange",render);render();
-if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");
-</script></body></html>
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1c2023">
+<link rel="apple-touch-icon" href="icon-192.png">
+<title>Checklist F-16 · BMS 4.38.2 · Block 50/50+</title>
+<style>
+:root{
+  --bg:#eef1f4; --p:#fff; --t:#17202a; --m:#5a6672;
+  --g:#12833f; --l:#dde3e8; --a:#0b6bcb;
+  --amber:#b86b00; --danger:#b3261e;
+  --shadow:0 1px 3px #0001, 0 4px 12px #0000000d;
+  --radius:14px;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#0d1218; --p:#171f28; --t:#e9eef3; --m:#93a1ae;
+    --g:#4ade80; --l:#26313c; --a:#5ab0ff;
+    --amber:#fbbf24; --danger:#f87171;
+    --shadow:0 1px 3px #0004, 0 4px 12px #0006;
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:var(--bg); color:var(--t);
+  font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  -webkit-text-size-adjust:100%;
+}
+main{max-width:760px;margin:auto;padding:0 14px calc(48px + env(safe-area-inset-bottom))}
+a{color:var(--a)}
+
+/* Header */
+header{
+  position:sticky; top:0; z-index:10;
+  background:var(--bg);
+  padding:10px 0 12px;
+  border-bottom:1px solid var(--l);
+  margin:0 -14px 0; padding-left:14px; padding-right:14px;
+}
+header .top{display:flex;align-items:center;gap:10px;min-height:36px}
+header .top .back{color:var(--t);text-decoration:none;font-size:1.15rem;line-height:1;padding:6px 8px;margin-left:-8px;border-radius:8px}
+header .top .back:active{background:var(--l)}
+h1{font-size:1.35rem;margin:6px 0 8px;letter-spacing:-.01em}
+h2{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--m);margin:22px 4px 10px;font-weight:700}
+.sub{color:var(--m);font-size:.82rem;margin:0 0 10px 4px}
+
+/* Progress */
+.progress-row{display:flex;align-items:center;gap:10px;margin-top:6px}
+progress{appearance:none;flex:1;height:8px;border:0;border-radius:8px;overflow:hidden;background:var(--l)}
+progress::-webkit-progress-bar{background:var(--l)}
+progress::-webkit-progress-value{background:var(--g);transition:width .25s}
+progress::-moz-progress-bar{background:var(--g)}
+.progress-row .n{color:var(--m);font-size:.85rem;font-variant-numeric:tabular-nums;min-width:3.5em;text-align:right}
+.progress-row .pct{color:var(--m);font-size:.85rem;font-variant-numeric:tabular-nums;min-width:2.5em;text-align:right}
+
+/* Search */
+.search{
+  width:100%;padding:10px 12px;margin:8px 0 2px;
+  font:inherit;color:var(--t);background:var(--p);
+  border:1px solid var(--l);border-radius:10px;
+  -webkit-appearance:none;
+}
+.search::placeholder{color:var(--m)}
+.search:focus{outline:2px solid var(--a);outline-offset:1px}
+
+/* Menu */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(min-width:520px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{
+  display:flex;flex-direction:column;gap:6px;
+  background:var(--p);color:var(--t);
+  padding:14px;min-height:92px;
+  border-radius:var(--radius);border-left:4px solid var(--a);
+  text-decoration:none;box-shadow:var(--shadow);
+  transition:transform .08s ease;
+}
+.card:active{transform:scale(.97)}
+.card b{font-weight:600;line-height:1.25}
+.card small{color:var(--m);font-size:.82rem;font-variant-numeric:tabular-nums}
+.card.done{border-left-color:var(--g)}
+.card .badge{
+  align-self:flex-start;font-size:.75rem;color:var(--m);
+  background:var(--bg);border-radius:999px;padding:2px 8px;
+}
+.card.done .badge{color:var(--g);background:color-mix(in srgb,var(--g) 15%,transparent)}
+
+/* Section card */
+.section{
+  background:var(--p);border-radius:var(--radius);
+  box-shadow:var(--shadow);margin:10px 0;overflow:hidden;
+}
+.section > summary{
+  list-style:none;cursor:pointer;
+  padding:12px 14px;
+  display:flex;align-items:center;gap:10px;
+  font-weight:600;
+  user-select:none;
+}
+.section > summary::-webkit-details-marker{display:none}
+.section > summary::before{
+  content:"▾";color:var(--m);font-size:.9rem;
+  transition:transform .15s;flex:none;
+}
+.section[open] > summary::before{transform:rotate(0)}
+.section:not([open]) > summary::before{transform:rotate(-90deg)}
+.section > summary .name{flex:1;font-size:.95rem}
+.section > summary .cnt{color:var(--m);font-size:.82rem;font-variant-numeric:tabular-nums}
+.section > summary .rst{
+  font-size:.75rem;color:var(--a);background:none;border:1px solid var(--l);
+  border-radius:999px;padding:3px 10px;cursor:pointer;
+}
+.section > summary .rst:hover{border-color:var(--a)}
+.section .items{padding:0 6px 6px}
+
+/* Item */
+.item{
+  padding:8px 8px;border-top:1px solid var(--l);
+}
+.item:first-child{border-top:0}
+.item .row{display:flex;gap:10px;align-items:flex-start}
+.item label{flex:1;display:flex;gap:12px;align-items:flex-start;cursor:pointer;padding:4px 0}
+.item input[type=checkbox]{
+  width:22px;height:22px;flex:none;margin:2px 0 0;
+  accent-color:var(--g);cursor:pointer;
+}
+.item .txt{flex:1;line-height:1.45}
+.item .ref{color:var(--m);font-size:.8rem;margin-left:4px;font-variant-numeric:tabular-nums}
+.item.checked .txt{color:var(--g);text-decoration:line-through;text-decoration-thickness:1.5px}
+.item.checked{opacity:.7}
+.item .btns{display:flex;gap:4px;flex:none}
+.item .btn{
+  min-width:36px;min-height:36px;padding:0 10px;
+  font:inherit;font-size:.9rem;
+  background:transparent;color:var(--a);
+  border:1px solid var(--l);border-radius:999px;
+  cursor:pointer;line-height:1;
+}
+.item .btn:active{background:var(--l)}
+.item .btn[aria-expanded=true]{background:var(--l)}
+.item .btn.note-on{border-color:var(--amber);color:var(--amber)}
+.item .hint, .item .note{
+  margin:6px 0 0 34px;padding:10px 12px;
+  background:var(--bg);border-radius:10px;
+  color:var(--m);font-size:.9rem;line-height:1.5;
+}
+.item .hint img{display:block;max-width:100%;max-height:340px;margin:8px auto 0;border-radius:8px}
+.item .note textarea{
+  width:100%;min-height:60px;resize:vertical;
+  font:inherit;color:var(--t);background:var(--p);
+  border:1px solid var(--l);border-radius:8px;padding:8px;
+}
+.item .note textarea:focus{outline:2px solid var(--a);outline-offset:1px}
+
+/* Guide (details) */
+details.guide{
+  background:var(--p);border-radius:12px;
+  box-shadow:var(--shadow);margin:8px 0;padding:0 4px;
+}
+details.guide > summary{
+  cursor:pointer;font-weight:600;padding:12px;
+  list-style:none;display:flex;align-items:center;gap:10px;
+}
+details.guide > summary::-webkit-details-marker{display:none}
+details.guide > summary::before{content:"▸";color:var(--m);transition:transform .15s;display:inline-block}
+details.guide[open] > summary::before{transform:rotate(90deg)}
+details.guide > summary .ref{color:var(--m);font-size:.8rem;font-weight:400;margin-left:auto}
+details.guide .body{padding:0 12px 12px;color:var(--m);font-size:.92rem;line-height:1.55}
+details.guide .body p{margin:8px 0 0}
+details.guide .body img{display:block;max-width:100%;max-height:340px;margin:8px auto 0;border-radius:8px}
+
+/* Footer */
+footer{margin-top:32px;padding-top:16px;border-top:1px solid var(--l);
+  display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+footer button{
+  font:inherit;font-size:.88rem;padding:8px 14px;
+  background:var(--p);color:var(--a);
+  border:1px solid var(--l);border-radius:999px;cursor:pointer;
+}
+footer button:hover{border-color:var(--a)}
+footer button.danger{color:var(--danger)}
+footer button.danger:hover{border-color:var(--danger)}
+
+/* Messages */
+.msg{margin:12px 0;padding:10px 12px;border-radius:10px;font-size:.9rem}
+.msg.info{background:color-mix(in srgb,var(--a) 12%,transparent);color:var(--a)}
+.msg.ok{background:color-mix(in srgb,var(--g) 15%,transparent);color:var(--g)}
+.msg.err{background:color-mix(in srgb,var(--danger) 12%,transparent);color:var(--danger)}
+.msg.warn{background:color-mix(in srgb,var(--amber) 15%,transparent);color:var(--amber)}
+
+/* Done banner */
+.done-banner{
+  text-align:center;padding:18px 12px;margin:14px 0;
+  background:color-mix(in srgb,var(--g) 12%,transparent);
+  border-radius:var(--radius);color:var(--g);font-weight:600;
+}
+
+/* Utility */
+.hidden{display:none !important}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+</style>
+</head>
+<body>
+<main id="app" aria-live="polite"></main>
+
+<script>
+"use strict";
+(function(){
+
+/* ============================================================
+ * COSTANTI APPLICAZIONE
+ * ============================================================ */
+const APP = {
+  name: "F-16 BMS Checklist",
+  version: "BMS 4.38.2",
+  aircraft: "F-16C/D Block 50 / 50+",
+  engine: "GE-129",
+  storageKey: "f16-ck",
+  imagesKey:  "f16-img",
+  notesKey:   "f16-notes",
+};
+
+/* ============================================================
+ * DATI
+ * Struttura di una pagina:
+ *   { id, g (gruppo), t (titolo), k ("c"|"g"), ref, s: [ [nomeSezione, items] ] }
+ * Struttura di un item:
+ *   [id, titolo, pagina(opz), hint(opz), opts(opz)]
+ *   opts: { timer: ms, tags: ["block50"] }
+ * ============================================================ */
+const PAGES = [
+  {
+    id: "avvio", g: "Voli", t: "Avviamento e taxi", k: "c",
+    ref: "T.O. BMS1F-16CM-1CL-1 · N-7 → N-9",
+    s: [
+      ["Prima dell'avviamento", [
+        ["0-0", "Luci esterne: MASTER NORM, ANTI-COLL 1-4, POSITION STEADY, WING/TAIL BRT, FUSELAGE OFF, FORM 100%, AR 0%", "25", null],
+        ["0-1", "IFF: manopola CNI su BACKUP", "26", null],
+        ["0-2", "Pannello FUEL: MASTER FUEL su MASTER (guardia chiusa), ENG FEED su NORM", "26", "Lasciare ENG FEED su OFF può causare guasti all'impianto carburante in volo."],
+        ["0-3", "ELEC: MAIN PWR su BATT", "26", "Si accendono la caution ELEC SYS e le luci FLCS RLY, MAIN GEN, STBY GEN."],
+        ["0-4", "TEST: tieni FLCS PWR TEST su TEST, poi rilascia", "26", "Tieni premuto. Si accendono FLCS PMG, ACFT BATT TO FLCS e le quattro FLCS PWR; FLCS RLY si spegne."],
+        ["0-5", "AUDIO1 e AUDIO2: COMM1 e COMM2, MSL e THREAT a ore 12; INTERCOM al massimo; ILS acceso", "26", null],
+        ["0-6", "UHF di backup: funzione BOTH, modo come da briefing (es. MNL 273.525 a Gunsan)", "27", "Finché CNI è su BACKUP è l'unica radio disponibile. COMM1 deve essere fuori da OFF."],
+        ["0-7", "Luci cockpit se servono; AIR SOURCE su NORM", "27", "Se AIR SOURCE non è su NORM compare la caution EQUIP HOT."],
+        ["0-8", "ANTI-ICE su ON (non AUTO)", "27", "Serve per il test che farai più avanti."],
+      ]],
+      ["Avviamento motore (GE-129 / PW-229)", [
+        ["1-0", "MAIN PWR da BATT a MAIN PWR", "33", "Errore comune: avviare in BATT. Il generatore principale non va in linea."],
+        ["1-1", "Chiudi il tettuccio e bloccalo con lo spider giallo", "33", "Tieni il clic destro sull'interruttore canopy fino in fondo, poi porta lo spider verso l'esterno: parte l'ECS e si spegne CANOPY."],
+        ["1-2", "Controlla throttle in CUTOFF, poi JFS su START2", "33", "Clic destro = START2 (usa entrambi gli accumulatori, consigliato al freddo). Clic sinistro = START1: un solo accumulatore, 50% di successo ma hai un secondo tentativo."],
+        ["1-3", "Luce JFS RUN accesa, SEC spenta (circa 20% RPM): throttle su IDLE", "33", "L'RPM sale da solo fino al 25% prima di avanzare il throttle. Light-off entro 10 s dall'avanzamento (vibrazione + RPM + FTIT in salita)."],
+        ["1-4", "Monitora motore: HYD/OIL PRESS spenta a 30-35%, FTIT sotto 750 °C", "33", "HOT START: FTIT oltre 750 °C o in salita rapida → CUTOFF subito, attendi 200 °C con JFS acceso, poi di nuovo IDLE. Se HYD/OIL resta accesa con olio sotto 15 psi, spegni il motore."],
+        ["1-5", "A regime: fuel flow 500-2000 PPH, ugello > 80%, RPM 65-77%, FTIT ≤ 625 °C, HYD A e B 2850-3250 psi, 3 luci carrello verdi", "34", "JFS si spegne a circa 50% RPM; ENGINE e STBY GEN a circa 60%; MAIN GEN 5-10 s dopo STBY GEN. SEAT NOT ARMED e 3 GREEN WHEELS DOWN accese confermano STBY GEN in linea."],
+        ["1-6", "Test FIRE & OHEAT, MAL & IND LTS e PROBE HEAT", "34", "Premendo FIRE & OHEAT: ENG FIRE, OVERHEAT, MASTER CAUTION. MAL & IND: tutte le luci e voce. PROBE HEAT su TEST: la luce lampeggia; poi OFF."],
+        ["1-7", "Ground crew: rimozione spina EPU; poi EPU su OFF e di nuovo NORM", "35", "Menu ATC, pagina Ground, sulla frequenza Ground. Usa il clic destro: il sinistro attiva l'EPU. Il test EPU/GEN a 80% RPM è facoltativo (freno di parcheggio tolto, ruote sui tacchi, freni sui pedali)."],
+      ]],
+      ["Sistemi e radio", [
+        ["2-0", "AVIONICS POWER: MMC, ST STA, MFD, UFC, GPS, DL accesi", "35", "MIDS resta OFF."],
+        ["2-1", "Quando compare il DED: INS su ALIGN NORM", "35", "Circa 4 minuti con EGI, 8 sugli altri blocchi. Non muovere l'aereo."],
+        ["2-2", "SNSR: FCR acceso, RDR ALT su STBY; pod se caricati", "35", "Il pod FLIR richiede 8-15 minuti di raffreddamento: accendilo presto."],
+        ["2-3", "Regola il sedile; controlla che l'INS stia allineando", "36", null],
+        ["2-4", "HUD acceso (rotella SYM), F-ACK, reset MASTER CAUTION e FLCS RESET", "36", "Un fault FLCS all'avvio è comune. Pulisci anche la MFL con OSB 3 nella pagina TEST del MFD. Non resettare la MC senza sapere perché si è accesa."],
+        ["2-5", "IFF MASTER su STBY, CNI su UFC", "36", null],
+        ["2-6", "Carica il DTC: pagina DTE del MFD, LOAD (OSB 3)", "36", "Fallo prima di impostare le radio: il DTC può sovrascrivere i preset."],
+        ["2-7", "COM1 su Ground (preset 2), COM2 su preset 15", "37", "Premi COM1 o COM2 sull'ICP, digita il numero, ENTR. Controlla nella pagina CNI."],
+      ]],
+      ["Controlli e setup", [
+        ["3-0", "Muovi stick e pedali, poi FLCS BIT", "38", "Tutti gli interruttori FLT CONTROL in basso. La luce RUN verde resta accesa durante il test; se compare FAIL ripetilo."],
+        ["3-1", "Test DIGITAL BACKUP, poi rimettilo OFF", "38", "Si accende DBU; muovi i comandi e verifica."],
+        ["3-2", "Trim: verifica TRIM/AP DISC e aghi centrati", "38", "In DISC il trim sullo stick non deve muovere nulla. Torna su NORM, prova e ricentra."],
+        ["3-3", "Se previsto rifornimento: test AIR REFUEL", "38", "OPEN: RDY blu. Premi DISC sullo stick: DISC ambra per 3 s, poi RDY. Richiudi."],
+        ["3-4", "SEC check: ENG CONT su SEC, poi PRI", "39", "Ruote sui tacchi, freni sui pedali. In SEC: MASTER CAUTION e SEC accese, ugello sotto 5%. In PRI: ugello oltre 94% e luci spente. Richiudi la guardia."],
+        ["3-5", "Aerofreni: apri e richiudi", "40", "2 s per aprire, 6 per chiudere."],
+        ["3-6", "TWA POWER; CMDS: RWR, JMR, CH, FL su ON; MODE come da briefing", "40", "Deve accendersi GO."],
+        ["3-7", "Carrello: CAT I/III secondo il carico, ANTI-SKID, 3 verdi", "40", null],
+        ["3-8", "RWR: SYS TEST, test MSL LAUNCH, poi HANDOFF", "40", "HANDOFF abilita il diamond float: senza, l'RWR non ti avvisa correttamente."],
+        ["3-9", "DED: ALOW MSL FLOOR 14000, TACAN 75X, ILS 110.30, BINGO 3000", "41", "ALOW: dobber giù fino a MSL FLOOR, 14000 ENTR. T-ILS: 75 ENTR, poi dobber su e 11030 ENTR. BINGO: LIST, 2, 3000 ENTR."],
+        ["3-10", "FUEL QTY SEL: controlla e lascia su NORM", "41", "TEST: aghi 2000, totalizzatore 6000. Fuori da NORM non ricevi avvisi BINGO e TRAPPED FUEL."],
+        ["3-11", "PFLD senza fault; EPU fuel 95-102%", "42", null],
+        ["3-12", "ALIGN lampeggia nell'HUD: INS su NAV", "42", null],
+        ["3-13", "Luci da taxi: TAXI, ANTI-COLL, WING/FUS BRT", "42", null],
+        ["3-14", "ANTI-ICE: OFF, verifica calo FTIT, poi AUTO", "42", "La FTIT deve scendere di almeno 10° (in BMS circa 40°). Conta la variazione, non il valore."],
+        ["3-15", "OBOGS su BIT (dopo 2 min di IDLE); leva verde ON", "42", "OXY LOW si accende per 10 s."],
+        ["3-16", "HMCS acceso e allineato in COARSE", "43", "Ideale attendere 15 min. LIST, 0, HMCS, SEQ; M-SEL su COARSE. Sovrapponi le croci, premi Cursor Enable, tieni ferma la testa fino ad \"Align OK\", poi M-SEL."],
+        ["3-17", "Arma il sedile, NWS inserito, freni; chiedi di togliere i tacchi (t, 2)", "45", null],
+        ["3-18", "Ottieni QNH, vento e pista (ATIS 120.225)", "46", null],
+      ]],
+      ["Taxi ed EOR", [
+        ["4-0", "Chiedi a Ground l'autorizzazione al taxi; luce carrello TAXI", "47", "Non muoverti senza clearance."],
+        ["4-1", "Avanza e prova subito i freni", "47", null],
+        ["4-2", "Rulla: max 25 kt dritto, 10 kt in curva, fino a EOR South (RWY 36)", "47", "A sinistra sul raccordo Papa. Evita di frenare di continuo: rischio hot brakes."],
+        ["4-3", "Parcheggia in EOR: luce carrello OFF, ANTI-COLL STEADY", "48", "Controlli finali: armamento, boresight FLIR, TGP."],
+        ["4-4", "Controlla le maniche a vento; passa a Tower (preset 3) e dichiarati pronto (t t 1)", "49", null],
+        ["4-5", "Verso hold short: luce carrello LANDING, ANTI-COLL 1-4 FLASH", "49", null],
+      ]],
+    ],
+  },
+  {
+    id: "decollo", g: "Voli", t: "Decollo", k: "c",
+    ref: "T.O. BMS1F-16CM-1CL-1 · N-25 → N-27",
+    s: [
+      ["Decollo", [
+        ["5-0", "Autorizzazione ricevuta: allineati sulla pista", "52", null],
+        ["5-1", "Motore e luci di avviso OK; RDR ALT ON, IFF NORM, visiera giù", "52", null],
+        ["5-2", "Conosci la velocità di rotazione (qui circa 125 kt)", "52", "Dipende dal peso: circa 165 kt a pieno carico. Calcolala con WDP."],
+        ["5-3", "Freni premuti, 90% RPM, controlla i motori, rilascia; MIL e poi AB", "55", "Stacca il NWS il prima possibile (entro 80 kt) e correggi leggero con i pedali."],
+        ["5-4", "A VR tira dolcemente: gun cross sui 10°, mai oltre 14°", "55", "Usa la gun cross (asse fusoliera), non il FPM. Oltre 14° rischi di strisciare l'ugello."],
+        ["5-5", "Salita positiva: carrello su, prima di 300 kt; togli l'AB per tempo", "55", "Carrello bloccato: 3 verdi e luce della leva spente. Se la leva resta accesa, resta sotto 300 kt."],
+        ["5-6", "Departure (preset 4): Report Airborne", "55", null],
+      ]],
+    ],
+  },
+  {
+    id: "visual", g: "Voli", t: "Atterraggio visual", k: "c",
+    ref: "T.O. BMS1F-16CM-1CL-1 · N-28",
+    s: [
+      ["Avvicinamento (20-10 NM)", [
+        ["v0", "Allineati alla pista (TACAN o a vista), 2000 ft, meno di 300 kt", "82", "Aerofreni se serve rallentare."],
+        ["v1", "Approach: richiedi unrestricted approach (t t t 6)", "83", "Ricevi il QNH: impostalo."],
+        ["v2", "A 10 NM: Tower (preset 3), Request Landing (t t 2)", "83", null],
+      ]],
+      ["Finale (9-6 NM)", [
+        ["v3", "Carrello giù sotto 300 kt, 3 verdi", "83", "Flap automatici. Compare la staffa AOA nell'HUD."],
+        ["v4", "Aerofreni aperti, FPM sulla soglia, linea -2,5°", "85", "PAPI: 2 bianche e 2 rosse. Più rosse = sei basso."],
+        ["v5", "AOA 11-13° regolata con il motore", "85", "FPM sopra la staffa: veloce, riduci. Sotto: lento, dai motore."],
+        ["v6", "Report on Final (t t 4)", "85", null],
+      ]],
+      ["Contatto", [
+        ["v7", "Flare leggera: FPM al centro della staffa (13°), motore IDLE", "86", null],
+        ["v8", "Aerobraking tenendo 13°", "86", "Non tirare troppo: strisci ugello e aerofreni."],
+        ["v9", "A 80-90 kt appoggia il muso, poi freni", "86", "NWS solo sotto 70-80 kt."],
+      ]],
+    ],
+  },
+  {
+    id: "ils", g: "Voli", t: "Atterraggio ILS", k: "c",
+    ref: "T.O. BMS1F-16CM-1CL-1 · N-28",
+    s: [
+      ["Preparazione (oltre 10 NM)", [
+        ["i0", "Approach: unrestricted approach (t t t 6), imposta QNH", "133", null],
+        ["i1", "T-ILS: TACAN 75 ENTR, ILS 11030 ENTR, CRS 356 ENTR", "133", "Valori di Gunsan RWY 36. Bandiere rosse LOC/GS sull'ADI = frequenza errata."],
+        ["i2", "ILS acceso (manopola ILS su AUDIO 2)", "133", null],
+        ["i3", "CMD STRG selezionato (0 M-SEL)", "133", "Facoltativo: guida nell'HUD."],
+        ["i4", "EHSI: tasto M fino a PLS/TCN o PLS/NAV, CRS 356", "133", null],
+      ]],
+      ["Localizzatore", [
+        ["i5", "Volo livellato sotto il sentiero; porta l'FPM sul cue CMD STRG", "135", "Il sentiero si intercetta sempre dal basso."],
+        ["i6", "A 10 NM: Tower, Request Landing (t t 2); controlla il vento (DCS destra)", "135", null],
+      ]],
+      ["Sentiero (6-9 NM)", [
+        ["i7", "Barra glideslope al centro: carrello giù (sotto 300 kt) e aerofreni", "135", null],
+        ["i8", "Tieni le barre centrate e il cue nell'FPM, AOA 11-13°", "136", "Ogni tacca vale 2,5°."],
+        ["i9", "Report on Final (t t 4); pista in vista: atterra come in visual", "136", null],
+      ]],
+    ],
+  },
+  {
+    id: "overhead", g: "Voli", t: "Atterraggio overhead", k: "c",
+    ref: "T.O. BMS1F-16CM-1CL-1 · N-28",
+    s: [
+      ["Ingresso", [
+        ["o0", "Request Overhead Approach (t t t 3); a 10 NM Tower, t t 2", "86", "Contatta Tower prima del break."],
+        ["o1", "Initial: 300 kt, 1500 ft AGL, asse pista", "86", null],
+      ]],
+      ["Break e sottovento", [
+        ["o2", "Break a 180° (Gunsan 36: a sinistra), report t t 5", "87", "Da solo: quando la soglia opposta sparisce sotto il muso. Senza report non arriva l'autorizzazione."],
+        ["o3", "Sottovento 176°, 230-200 kt, carrello giù, ala sulla pista", "87", null],
+      ]],
+      ["Base e finale", [
+        ["o4", "Perch (bordo anteriore dell'ala sulla soglia): riduci e vira scendendo", "87", "Circa 11° AOA; un beep occasionale è normale."],
+        ["o5", "Finale: aerofreni, PAPI, on speed; poi come in visual", "88", null],
+      ]],
+    ],
+  },
+  {
+    id: "dopo", g: "Voli", t: "Rientro e spegnimento", k: "c",
+    ref: "T.O. BMS1F-16CM-1CL-1 · N-28 → N-29",
+    s: [
+      ["Dopo l'atterraggio", [
+        ["d0", "Libera la pista, oltre le hold line chiudi gli aerofreni", "89", null],
+        ["d1", "Ground (preset 2), rulla in EOR, luce carrello OFF", "89", null],
+        ["d2", "Luci: ANTI-COLL 1 FLASH, POSITION BRT, FUSELAGE OFF, FORM 100%", "89", null],
+      ]],
+      ["Parcheggio", [
+        ["d3", "Parcheggia; tacchi (t 2) ed EPU safe (t 1)", "89", null],
+        ["d4", "Spegni l'avionica, poi throttle CUTOFF", "89", null],
+        ["d5", "Apri il tettuccio, MAIN PWR OFF", "89", null],
+      ]],
+    ],
+  },
+  {
+    id: "lgb", g: "Armi", t: "Bombe laser (LGB)", k: "c",
+    ref: "TO 1F-16CM/AM-1 · A-G Delivery",
+    s: [
+      ["Prima del volo", [
+        ["lgb0", "Codice laser della bomba = codice del TGP", "183", "Il codice della bomba si imposta nel LOADOUT e non si cambia in volo. Il codice del TGP: LIST, 0, 5, prima riga, ENTR."],
+      ]],
+      ["Sistemi (prima dell'IP)", [
+        ["lgb1", "A-G, MASTER ARM su ARM (SIM = la bomba non cade)", "185", null],
+        ["lgb2", "FCR a sinistra, HSD a destra; TGP su un altro tasto MFD", "186", "Il TGP parte in STBY: con A-G si sveglia e guarda lo steerpoint."],
+        ["lgb3", "Pagina LASER (LIST 0 5): LASER A-G su CMBT", "186", "Ogni tasto ICP con la riga selezionata alterna TRNG e CMBT. Solo il laser combat guida la bomba."],
+        ["lgb4", "Laser auto-start 12 s (Paveway II) o 20 s (Paveway III)", "186", null],
+        ["lgb5", "Interruttore LASER del pannello MISC su ARM", "186", "Su OFF la bomba cade senza guida. Nell'HUD: L fissa = armato, L lampeggiante = emette."],
+        ["lgb6", "SMS: GBU-12, release SINGLE, arming delay 4.58 s", "186", "CNTL (OSB 5), AD1 (OSB 19)."],
+        ["lgb7", "TGP: N/M da CNTL (OSB 5, OSB 18) per coordinate e riferimento nord", "186", null],
+        ["lgb8", "Cursor Zero (OSB 10), TMS giù, WIDE", "186", "Cancella ogni slew prima di iniziare, altrimenti i sensori guardano fuori bersaglio."],
+      ]],
+      ["Ingresso", [
+        ["lgb9", "Seleziona lo steerpoint del bersaglio, vira in finale", "187", null],
+        ["lgb10", "TGP SOI (DMS giù), TMS su: stabilizza a terra", "187", "Il laser spara solo se il TGP è SOI."],
+        ["lgb11", "NARO (OSB 3); WHOT/BHOT/TV con OSB 6", "187", null],
+        ["lgb12", "Misura con il laser: primo scatto del grilletto", "189", "Vale solo se davanti alla distanza c'è L."],
+        ["lgb13", "SMS su CCRP (MSL STEP se serve)", "177", "Ignora il primo cue (loft) se voli livellato."],
+      ]],
+      ["Rilascio", [
+        ["lgb14", "Consenso: tieni il pickle poco prima del cue di livello", "177", "Non tenerlo premuto troppo in anticipo."],
+        ["lgb15", "Trim sul lato dell'ala da cui è partita la bomba", "191", "Il TGP evidenzia la stazione successiva."],
+        ["lgb16", "Vira verso l'ala senza pod (qui sinistra)", "191", "Una virata dal lato del pod lo copre con la cellula."],
+        ["lgb17", "A 12 s all'impatto la L lampeggia: tieni il cursore sul bersaglio", "191", "Spostarlo troppo fa mancare la bomba."],
+      ]],
+      ["Dopo", [
+        ["lgb18", "TMS giù, WIDE, Cursor Zero (OSB 10)", "192", "La prossima bomba parte dall'ala opposta."],
+      ]],
+    ],
+  },
+  {
+    id: "mav", g: "Armi", t: "Maverick (AGM-65)", k: "c",
+    ref: "TO 1F-16CM/AM-1 · Maverick",
+    s: [
+      ["Prima del volo", [
+        ["mav0", "Alimenta i missili con anticipo (3 min di spin-up)", "212", "Batteria: 60 minuti senza video, 30 con video, cumulativi. Spegnili quando non servono."],
+      ]],
+      ["Boresight (facoltativo, utile con il TGP)", [
+        ["mav1", "A-G, MASTER ARM su SIM, FCR/TGP a sinistra e WPN/HSD a destra", "214", "Senza SIM o ARM e missile disingabbiato il WPN è nero. Disingabbia con UNCAGE sulla manetta."],
+        ["mav2", "Scegli la stazione 3 sul TGP (step arma)", "215", "Va fatto per ogni binario, non per ogni missile."],
+        ["mav3", "TGP SOI: scegli un edificio isolato e TMS su", "215", "Scegli un edificio riconoscibile anche nel WPN."],
+        ["mav4", "SOI al WPN, croce sullo stesso edificio, TMS su, poi OSB 20 (BSGT)", "216", "Si evidenzia per un attimo."],
+        ["mav5", "Ripeti sulla seconda stazione", "216", "Disingabbia prima il missile."],
+        ["mav6", "Verifica: sopra la stazione compare \"C\"", "218", "\"I\" = boresight incompleto, \"S\" = missile slaved."],
+        ["mav7", "TMS giù, WIDE, Cursor Zero (OSB 9)", "219", null],
+      ]],
+      ["Ingresso e lancio", [
+        ["mav8", "MASTER ARM su ARM, alimenta i missili prima del bersaglio", "219", null],
+        ["mav9", "Scegli il modo con OSB 2 o CURSOR ENABLE", "213", "PRE: dal TGP/FCR. VIS: con il TD box nell'HUD. BORE: croce nell'HUD sul bersaglio."],
+        ["mav10", "PRE: TGP, TMS su sul bersaglio; il lock passa al WPN", "219", "Non serve trasferire il SOI al WPN."],
+        ["mav11", "Controlla: caret nel MLE, croce di puntamento ferma nel keyhole", "221", "Croce lampeggiante = tiro non valido, il missile mancherà. TMS destra rifiuta e riprova."],
+        ["mav12", "Limiti: sotto Mach 1,2, bank 30°, picchiata 60°, roll 30°/s, G da 0,5 a 3", "213", "Il Maverick spara sempre, anche fuori limiti."],
+        ["mav13", "Pickle, poi allontanati dal bersaglio", "220", "È lento: riprendi il bersaglio e ripeti."],
+      ]],
+    ],
+  },
+  {
+    id: "lgbx", g: "Armi", t: "Laser: varianti e problemi", k: "g",
+    ref: "TO 1F-16CM/AM-1 · Laser",
+    s: [
+      ["Se qualcosa non va", [
+        ["lgbx0", "La bomba non guida", "184", "Controlla il codice, CMBT, LASER su ARM, TGP SOI e nuvole sopra il bersaglio. Solo L davanti alla distanza è conferma."],
+        ["lgbx1", "Il bersaglio è dietro un edificio", "191", "Sgancia e poi sposta il cursore quando si libera la visuale."],
+      ]],
+      ["Varianti", [
+        ["lgbx2", "Lancio in loft a bassa quota", "192", "Inserisci le coordinate con N (2) ed E (6), poi sale a 500 ft e 500-550 kt. Cattura dopo il rilascio."],
+        ["lgbx3", "Illuminare per un compagno (buddy lasing)", "194", "Imposta il suo codice, cattura il bersaglio e lasa a mano con il primo scatto prima dell'impatto."],
+        ["lgbx4", "Seguire il laser di un altro (LST)", "195", "Codice nella riga LST di LIST 0 5, OSB 20 oppure MAN RNG/UNCAGE: LSRCH, DETECT, LTRCK."],
+      ]],
+    ],
+  },
+  {
+    id: "nav", g: "Guide", t: "Navigazione", k: "g",
+    ref: "TO 1F-16CM/AM-1 · Navigation",
+    s: [
+      ["Rotta", [
+        ["n0", "Andare allo steerpoint successivo", "68", "Frecce ▲▼ sull'ICP. Metti il tadpole dentro l'FPM."],
+        ["n1", "Cambiare steerpoint in automatico", "69", "ICP STPT, DCS destra: AUTO. DCS sinistra torna a CNI (compare una A)."],
+        ["n2", "Vedere vento e deriva", "69", "Pagina CNI, DCS destra. Se l'FPM esce dall'HUD: DRIFT C/O (rimetti NORM prima di atterrare)."],
+        ["n3", "Vedere la rotta dall'alto", "68", "HSD sull'MFD: OSB 1 centra, OSB 19/20 zoom."],
+        ["n4", "Salire risparmiando carburante", "70", "MIL, a 350 kt cabra e mantieni 350 kt. Oltre 14000 ft altimetro su 29.92 / 1013."],
+        ["n5", "Riscaldare il G (G warm-up)", "69", "Una virata di 90° a 3-5 G e una a 5-7 G, 400-425 kt."],
+      ]],
+      ["Strumenti", [
+        ["n6", "Usare il TACAN sull'HSI", "70", "T-ILS sull'ICP, canale ENTR (Gunsan 75X). Modo TCN, CRS per centrare il CDI."],
+        ["n7", "Seguire lo steerpoint sull'HSI", "71", "Modo NAV (tasto M sull'EHSI)."],
+        ["n8", "Modificare le coordinate di uno steerpoint", "71", "Pagina STPT, DCS giù fino a LAT. Prima il punto cardinale (2=N, 6=E), poi le cifre, ENTR."],
+        ["n9", "Inserire l'autopilota", "72", "AP destro ALT HOLD, sinistro STRG SEL. Richiede carrello su, AOA sotto 15°, ALT FLAPS non in EXTEND. Il motore resta manuale."],
+        ["n10", "Arrivare in orario (TOS)", "72", "CRUS (5), DCS destra fino a TOS, M-SEL. L'HUD mostra ETA; regola la velocità al suolo."],
+        ["n11", "Controllare carburante e sbilanciamento", "70", "Indicatore sulla console destra. Se si vede rosso sugli aghi, controlla ENG FEED."],
+      ]],
+    ],
+  },
+  {
+    id: "emerg", g: "Emergenze", t: "Emergenze vere", k: "g",
+    ref: "T.O. BMS1F-16CM-1CL-1 · EP-1 → EP-6",
+    s: [
+      ["Motore e impianti", [
+        ["e0", "Motore spento in volo (air start)", "59", "Throttle CUTOFF, supera l'idle detent, metti a metà. Se RPM sotto 25%: sotto 20000 ft e 400 kt, JFS START2. Dopo: JFS off, CAUTION RESET, EPU OFF poi NORM."],
+        ["e1", "Atterraggio senza motore", "60", "Punta la pista più vicina, sgancia i carichi, circa 210 kt (7° AOA). L'EPU dura circa 10 minuti."],
+        ["e2", "ELEC SYS accesa", "58", "CAUTION RESET sul pannello ELEC (la Master Caution non basta)."],
+        ["e3", "Sganciare i carichi d'emergenza", "61", "Tieni premuto EMER STORES JETTISON. Carrello su."],
+      ]],
+      ["Cabina", [
+        ["e4", "CANOPY accesa", "58", "Spingi lo spider verso l'esterno. Se resta: visiera giù, 180 kt, sedile basso, ALT FLAPS EXTEND, atterra. Se è pressione: sotto 25000 ft."],
+        ["e5", "Eiezione", "59", "Tira la maniglia."],
+      ]],
+      ["Carrello, freni, gomme", [
+        ["e6", "La leva carrello non scende", "77", "Premi DN LOCK REL e subito abbassa la leva."],
+        ["e7", "Carrello non esce", "78", "Sotto 190 kt se possibile (mai oltre 300): tira ALT GEAR. Poi niente NWS; freni su CHAN 2."],
+        ["e8", "Carrello ancora non sicuro", "78", "Non usare il cavo se manca una gamba. Apri la checklist EP Landing ufficiale: la procedura cambia secondo la gamba."],
+        ["e9", "Gomma scoppiata", "77", "Alleggerisci, tocca sul lato opposto, correggi con rollio e NWS, fermati dritto e spegni."],
+        ["e10", "Freni surriscaldati (HOT BRAKES)", "32", "Usa poco i freni, vai in area hot brakes, niente freno di parcheggio. EPU OFF, throttle OFF, MAIN PWR OFF."],
+        ["e11", "Pista corta o freni deboli: cavo", "81", "Gancio giù, tocca almeno 500 ft prima del cavo, resta al centro."],
+      ]],
+    ],
+  },
+  {
+    id: "errori", g: "Emergenze", t: "Errori e problemi", k: "g",
+    ref: "T.O. BMS1F-16CM-1CL-1 · EP / Appendici",
+    s: [
+      ["In avviamento", [
+        ["x0", "Il JFS non parte", "28", "Con START1 capita (50%). Rimetti OFF e riprova. JFS oltre 4 minuti si surriscalda."],
+        ["x1", "RPM fermo dopo aver mosso il throttle", "28", "Controlla calibrazione e tasto idle detent."],
+        ["x2", "FTIT oltre 750 °C (hot start)", "30", "CUTOFF subito, JFS acceso, attendi 200 °C."],
+        ["x3", "HYD/OIL accesa al 35% RPM", "30", "Spegni il motore; sotto 20% RPM ripeti."],
+        ["x4", "EQUIP HOT", "30", "AIR SOURCE su NORM. Se resta dopo 1 minuto, abortisci."],
+        ["x5", "FLCS BIT fallito", "30", "Switch FLT CONTROL tutti in basso, ripeti il BIT."],
+      ]],
+      ["In rullaggio e in volo", [
+        ["x6", "NWS FAIL", "30", "Non inserire NWS; timone e freni."],
+        ["x7", "ANTI-SKID accesa", "29", "ANTI-SKID OFF, BRAKE CHAN 2; conta su una frenata più lunga."],
+        ["x8", "L'autopilota si stacca (WARN)", "72", "Controlla carrello, AOA, ALT FLAPS, TRIM/AP DISC."],
+        ["x9", "Sbandiera ILS rossa", "133", "Frequenza errata: reinseriscila."],
+        ["x10", "Niente autorizzazione dopo l'overhead", "88", "Non hai fatto il report break (t t 5)."],
+      ]],
+    ],
+  },
+  {
+    id: "ded", g: "Sistemi", t: "DED / ICP", k: "g",
+    ref: "TO 1F-16CM/AM-1 · DED / ICP",
+    s: [
+      ["Basi", [
+        ["u0", "Tornare alla pagina principale (CNI)", "69", "DCS a sinistra."],
+        ["u1", "Inserire un valore", "37", "Digita sul tastierino, ENTR. DCS su/giù cambia campo."],
+      ]],
+      ["Funzioni", [
+        ["u2", "Cambiare frequenza radio", "37", "COM1 o COM2, numero preset, ENTR."],
+        ["u3", "Impostare TACAN o ILS", "41", "T-ILS (1), canale 75 ENTR o frequenza 11030 ENTR."],
+        ["u4", "Impostare la quota di allarme", "41", "ALOW (2), inserisci il valore, ENTR."],
+        ["u5", "Vedere o modificare uno steerpoint", "71", "STPT (4)."],
+        ["u6", "Gestire il tempo sullo steerpoint", "72", "CRUS (5), DCS destra."],
+        ["u7", "Impostare il BINGO", "41", "LIST, 2, valore (es. 3000), ENTR."],
+        ["u8", "Allineare il casco HMCS", "43", "LIST, 0, HMCS."],
+      ]],
+    ],
+  },
+  {
+    id: "mfdp", g: "Sistemi", t: "MFD: come faccio...", k: "g",
+    ref: "TO 1F-16CM/AM-1 · MFD",
+    s: [
+      ["Cambiare pagina e schermo", [
+        ["mfdp0", "Passare a un'altra pagina", null, "DMS sinistra o destra sceglie lo schermo. Il tasto in basso con il nome della pagina la attiva. Nozione generale."],
+        ["mfdp1", "Rendere uno schermo attivo (SOI)", "186", "DMS giù. L'asterisco indica il SOI."],
+      ]],
+      ["FCR", [
+        ["mfdp2", "Zoomare sul bersaglio", "177", "Seleziona lo steerpoint, OSB 3 per DBS2, TMS su per designare."],
+      ]],
+      ["TGP", [
+        ["mfdp3", "Cercare il bersaglio", "187", "A-G acceso, DMS giù per SOI, TMS su per stabilizzare, OSB 3 per NARO."],
+        ["mfdp4", "Misurare con il laser", "189", "Primo scatto del grilletto: la distanza mostra L."],
+        ["mfdp5", "Cambiare immagine", "187", "OSB 6: WHOT, BHOT, TV."],
+        ["mfdp6", "Annullare gli spostamenti", "186", "TMS giù, WIDE, OSB 10 (CZ)."],
+      ]],
+      ["SMS", [
+        ["mfdp7", "Cambiare arma o modo di sgancio", "175", "MSL STEP, oppure OSB 2 (CCIP, CCRP, DTOS)."],
+        ["mfdp8", "Sgancio in coppia", "175", "OSB 8."],
+        ["mfdp9", "Ritardo di armamento", "175", "CNTL (OSB 5), AD1 (OSB 19), valore, poi di nuovo OSB 5."],
+      ]],
+      ["WPN (Maverick)", [
+        ["mfdp10", "Vedere il video", "214", "MASTER ARM su SIM o ARM e UNCAGE."],
+        ["mfdp11", "Allineare il missile al TGP", "216", "Croce sul bersaglio, TMS su, OSB 20 (BSGT)."],
+        ["mfdp12", "Cambiare modo", "213", "OSB 2: PRE, VIS, BORE."],
+      ]],
+      ["Altre pagine", [
+        ["mfdp13", "Caricare la missione", "36", "DTE, LOAD (OSB 3)."],
+        ["mfdp14", "Cancellare i fault", "32", "TEST, OSB 3."],
+        ["mfdp15", "Centrare e zoomare la mappa", "68", "HSD: OSB 1 centra, OSB 19/20 zoom."],
+      ]],
+    ],
+  },
+  {
+    id: "mfdt", g: "Sistemi", t: "MFD: cosa fa ogni tasto", k: "g",
+    ref: "TO 1F-16CM/AM-1 · HOTAS",
+    s: [
+      ["Sullo stick", [
+        ["mfdt0", "TMS su", "187", "FCR/TGP: designa e stabilizza il sensore sul punto. TGP: segue il bersaglio. SMS: designa nel modo DTOS."],
+        ["mfdt1", "TMS giù", "186", "Annulla tracking e stabilizzazione."],
+        ["mfdt2", "TMS destra", "221", "Con il TGP in SOI: rifiuta il passaggio del bersaglio al Maverick."],
+        ["mfdt3", "DMS giù", "186", "Rende attivo (SOI) lo schermo in uso."],
+        ["mfdt4", "DMS sinistra o destra", "174", "Porta la pagina sull'MFD sinistro o destro."],
+        ["mfdt5", "Grilletto, primo scatto", "189", "Spara il laser del TGP a mano."],
+      ]],
+      ["Sulla manetta", [
+        ["mfdt6", "MSL STEP", "174", "Passa all'arma o al modo successivo (CCRP, CCIP, DTOS)."],
+        ["mfdt7", "CURSOR ENABLE", "213", "Con WPN in SOI: cambia PRE, VIS, BORE."],
+        ["mfdt8", "UNCAGE (MAN RNG)", "216", "Maverick: attiva il seeker. TGP: attiva l'LST."],
+      ]],
+      ["FCR", [
+        ["mfdt9", "OSB 3", "177", "Zoom DBS2."],
+      ]],
+      ["TGP", [
+        ["mfdt10", "OSB 3", "187", "WIDE o NARO."],
+        ["mfdt11", "OSB 5", "186", "Apre CNTL: coordinate, north pointer, meterstick."],
+        ["mfdt12", "OSB 6", "187", "WHOT, BHOT, TV."],
+        ["mfdt13", "OSB 10", "186", "CZ: azzera lo spostamento del cursore."],
+        ["mfdt14", "OSB 20", "195", "LST: cerca il laser di un altro velivolo."],
+      ]],
+      ["SMS", [
+        ["mfdt15", "OSB 2", "175", "Sotto-modo di sgancio (CCIP, CCRP, DTOS) o PRE/VIS/BORE del Maverick."],
+        ["mfdt16", "OSB 5", "175", "CNTL: ritardo e angolo di rilascio."],
+        ["mfdt17", "OSB 8", "175", "Rilascio singolo, in coppia, ripple."],
+        ["mfdt18", "OSB 19", "175", "AD1, ritardo di armamento (nella CNTL)."],
+      ]],
+      ["WPN", [
+        ["mfdt19", "OSB 2", "213", "Modo PRE, VIS, BORE."],
+        ["mfdt20", "OSB 9", "219", "CZ: azzera lo spostamento."],
+        ["mfdt21", "OSB 20", "216", "BSGT: conferma il boresight."],
+      ]],
+      ["TEST e DTE", [
+        ["mfdt22", "TEST OSB 3", "32", "Cancella la lista dei fault."],
+        ["mfdt23", "DTE OSB 3", "36", "LOAD: carica il DTC."],
+      ]],
+    ],
+  },
+];
+
+/* ============================================================
+ * VALIDAZIONE DATI (a runtime, non blocca)
+ * ============================================================ */
+const seenIds = new Set();
+const warnings = [];
+PAGES.forEach(pg => {
+  if (!pg.id || !pg.t) warnings.push(`Pagina senza id/t: ${JSON.stringify(pg.t)}`);
+  pg.s.forEach(([secName, items]) => {
+    items.forEach(it => {
+      const [id, t] = it;
+      if (!id) warnings.push(`Item senza id in "${pg.t} / ${secName}"`);
+      if (seenIds.has(id)) warnings.push(`ID duplicato: ${id}`);
+      seenIds.add(id);
+      if (!t) warnings.push(`Item senza titolo: ${id}`);
+    });
+  });
+});
+if (warnings.length) console.warn("[checklist] Validazione dati:", warnings);
+
+/* ============================================================
+ * STORE — persistenza
+ * ============================================================ */
+const Store = {
+  _read(key, fallback) {
+    try { return JSON.parse(localStorage.getItem(key)) ?? fallback; }
+    catch { return fallback; }
+  },
+  _write(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); return true; }
+    catch (e) { console.warn("localStorage full?", e); return false; }
+  },
+  progress() { return this._read(APP.storageKey, {}); },
+  setProgress(p) { return this._write(APP.storageKey, p); },
+  images() { return this._read(APP.imagesKey, {}); },
+  notes() { return this._read(APP.notesKey, {}); },
+  setNotes(n) { return this._write(APP.notesKey, n); },
+  exportAll() {
+    return {
+      app: APP.name, version: APP.version,
+      exportedAt: new Date().toISOString(),
+      progress: this.progress(),
+      notes: this.notes(),
+    };
+  },
+  importAll(obj) {
+    if (!obj || typeof obj !== "object") throw new Error("Formato non valido");
+    if (obj.progress && typeof obj.progress === "object") this.setProgress(obj.progress);
+    if (obj.notes && typeof obj.notes === "object") this.setNotes(obj.notes);
+  },
+  clearAll() {
+    this.setProgress({});
+    this.setNotes({});
+  },
+};
+
+/* Riferimenti "vivi" allo stato (getter per non dover rileggere sempre) */
+const state = { progress: Store.progress(), notes: Store.notes() };
+const refreshState = () => { state.progress = Store.progress(); state.notes = Store.notes(); };
+const saveProgress = () => Store.setProgress(state.progress);
+const saveNotes = () => Store.setNotes(state.notes);
+
+/* ============================================================
+ * HELPERS DOM
+ * ============================================================ */
+const $ = (tag, attrs = {}, parent) => {
+  const el = Object.assign(document.createElement(tag), attrs);
+  if (parent) parent.appendChild(el);
+  return el;
+};
+const $text = (tag, text, attrs = {}, parent) => {
+  const el = $text_(tag, attrs, parent);
+  el.textContent = text;
+  return el;
+};
+const $text_ = $; // alias per chiarezza
+const clear = (el) => { while (el.firstChild) el.removeChild(el.firstChild); };
+
+/* ============================================================
+ * UTILITY SULLE PAGINE
+ * ============================================================ */
+const allItemsOf = (page) => page.s.flatMap(([, items]) => items);
+const isChecklist = (page) => page.k === "c";
+const countDone = (page) => allItemsOf(page).filter(([id]) => state.progress[id]).length;
+const isPageDone = (page) => countDone(page) === allItemsOf(page).length && allItemsOf(page).length > 0;
+
+/* ============================================================
+ * RENDERING: MENU
+ * ============================================================ */
+function renderMenu(app) {
+  clear(app);
+  const hd = $("header", {}, app);
+
+  $text("h1", "F-16 BMS", {}, hd);
+  $text("div", `${APP.version} · ${APP.aircraft} · ${APP.engine}`, { className: "sub" }, hd);
+
+  const search = $("input", {
+    type: "search", className: "search",
+    placeholder: "Cerca nelle checklist…",
+    "aria-label": "Cerca nelle checklist",
+  }, hd);
+
+  const gridWrap = $("div", {}, app);
+  let lastGroup = null, currentGrid = null;
+
+  PAGES.forEach(page => {
+    if (page.g !== lastGroup) {
+      $text("h2", page.g, {}, gridWrap);
+      currentGrid = $("div", { className: "grid" }, gridWrap);
+      lastGroup = page.g;
+    }
+    const total = allItemsOf(page).length;
+    const done = isChecklist(page) ? countDone(page) : 0;
+    const card = $("a", {
+      className: "card" + (isChecklist(page) && isPageDone(page) ? " done" : ""),
+      href: "#" + page.id,
+      "data-search": (page.t + " " + page.g + " " + (page.ref || "")).toLowerCase(),
+    }, currentGrid);
+    $text("b", page.t, {}, card);
+    if (isChecklist(page)) {
+      $text("small", `${done} / ${total}`, {}, card);
+    } else {
+      $text("small", `${total} voci`, {}, card);
+    }
+  });
+
+  // Ricerca
+  search.addEventListener("input", () => {
+    const q = search.value.trim().toLowerCase();
+    gridWrap.querySelectorAll("h2").forEach(el => el.classList.toggle("hidden", !!q && ![...gridWrap.querySelectorAll(".card:not(.hidden)")].some(c => c.closest("div").previousElementSibling === el)));
+    gridWrap.querySelectorAll(".card").forEach(card => {
+      const hay = card.dataset.search + " " + card.textContent.toLowerCase();
+      card.classList.toggle("hidden", !!q && !hay.includes(q));
+    });
+  });
+
+  // Footer: export/import/reset
+  const footer = $("footer", {}, app);
+  const btnExport = $text("button", "Esporta progressi", {}, footer);
+  const btnImport = $text("button", "Importa progressi", {}, footer);
+  const btnReset = $text("button", "Azzera tutto", { className: "danger" }, footer);
+  const fileInput = $("input", { type: "file", accept: ".json,application/json", hidden: true }, footer);
+
+  const msgBox = $("div", {}, app);
+
+  btnExport.addEventListener("click", () => {
+    const blob = new Blob([JSON.stringify(Store.exportAll(), null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = $("a", { href: url, download: `f16-checklist-progress-${new Date().toISOString().slice(0,10)}.json` }, document.body);
+    a.click(); a.remove();
+    URL.revokeObjectURL(url);
+  });
+
+  btnImport.addEventListener("click", () => fileInput.click());
+  fileInput.addEventListener("change", async () => {
+    const f = fileInput.files[0];
+    if (!f) return;
+    try {
+      const text = await f.text();
+      const data = JSON.parse(text);
+      if (!confirm("Sovrascrivere i progressi attuali?")) return;
+      Store.importAll(data);
+      refreshState();
+      msgBox.textContent = "";
+      const m = $text("div", "Progressi importati.", { className: "msg ok" }, msgBox);
+      setTimeout(() => m.remove(), 2500);
+      render();
+    } catch (e) {
+      $text("div", "File non valido: " + e.message, { className: "msg err" }, msgBox);
+    } finally {
+      fileInput.value = "";
+    }
+  });
+
+  btnReset.addEventListener("click", () => {
+    if (btnReset.textContent === "Azzera tutto") {
+      btnReset.textContent = "Sicuro? Clicca di nuovo";
+      setTimeout(() => btnReset.textContent = "Azzera tutto", 4000);
+      return;
+    }
+    Store.clearAll();
+    refreshState();
+    render();
+  });
+
+  // Banner versione / disclaimer
+  const banner = $("div", { className: "msg info" }, app);
+  banner.textContent = "Checklist non per uso operativo reale — solo per Falcon BMS. " +
+    "Basata su T.O. BMS1F-16CM-1CL-1 e TO 1F-16CM/AM-1.";
+}
+
+/* ============================================================
+ * RENDERING: CHECKLIST
+ * ============================================================ */
+function renderChecklist(app, page) {
+  clear(app);
+  const hd = $("header", {}, app);
+  const top = $("div", { className: "top" }, hd);
+  $text("a", "← Menu", { href: "#", className: "back" }, top);
+
+  $text("h1", page.t, {}, hd);
+  if (page.ref) $text("div", page.ref, { className: "sub" }, hd);
+
+  const progRow = $("div", { className: "progress-row" }, hd);
+  const total = allItemsOf(page).length;
+  const bar = $("progress", { max: total, value: 0 }, progRow);
+  const n = $text("span", "0", { className: "n", "aria-live": "polite" }, progRow);
+  const pct = $text("span", "0%", { className: "pct" }, progRow);
+
+  const searchWrap = $("div", {}, app);
+  const search = $("input", {
+    type: "search", className: "search",
+    placeholder: "Filtra questa pagina…",
+    "aria-label": "Filtra questa pagina",
+  }, searchWrap);
+
+  const contentWrap = $("div", {}, app);
+  const msgWrap = $("div", {}, app);
+
+  const updateProgress = () => {
+    const d = countDone(page);
+    bar.value = d;
+    n.textContent = `${d} di ${total}`;
+    pct.textContent = `${Math.round(100 * d / total)}%`;
+    // Banner "fatto"
+    contentWrap.querySelectorAll(".done-banner").forEach(e => e.remove());
+    if (isPageDone(page)) {
+      $text("div", "✓ Tutte le voci di questa pagina sono spuntate.", { className: "done-banner" }, contentWrap);
+    }
+  };
+
+  // Costruisce le sezioni
+  const sectionEls = [];
+  page.s.forEach(([secName, items], idx) => {
+    const det = $("details", { className: "section", open: true }, contentWrap);
+    const sum = $("summary", {}, det);
+    $text("span", secName, { className: "name" }, sum);
+    const cnt = $text("span", `0/${items.length}`, { className: "cnt" }, sum);
+    const rst = $text("button", "Reset", { className: "rst", type: "button" }, sum);
+
+    const itemsWrap = $("div", { className: "items" }, det);
+    const itemEls = [];
+
+    items.forEach(item => {
+      const [id, title, pageRef, hint] = item;
+      const el = $("div", { className: "item" }, itemsWrap);
+      el.dataset.id = id;
+      el.dataset.search = (title + " " + (hint || "") + " " + (pageRef || "")).toLowerCase();
+      itemEls.push(el);
+
+      const row = $("div", { className: "row" }, el);
+      const label = $("label", {}, row);
+      const cb = $("input", { type: "checkbox", checked: !!state.progress[id] }, label);
+      const txt = $("span", { className: "txt" }, label);
+      txt.textContent = title;
+      if (pageRef) $text("span", ` (p. ${pageRef})`, { className: "ref" }, txt);
+
+      const btns = $("div", { className: "btns" }, row);
+
+      // Hint
+      if (hint || (Store.images()[id] || []).length) {
+        const btnH = $text("button", "?", {
+          className: "btn", type: "button",
+          "aria-label": "Spiegazione", "aria-expanded": "false",
+        }, btns);
+        const hintDiv = $("div", { className: "hint", hidden: true }, el);
+        if (hint) $text("p", hint, {}, hintDiv);
+        (Store.images()[id] || []).forEach(u => $("img", { src: u, alt: "Comando" }, hintDiv));
+        btnH.addEventListener("click", () => {
+          const open = hintDiv.hidden;
+          hintDiv.hidden = !open;
+          btnH.setAttribute("aria-expanded", String(open));
+        });
+      }
+
+      // Nota
+      const noteBtn = $text("button", "✎", {
+        className: "btn" + (state.notes[id] ? " note-on" : ""),
+        type: "button", "aria-label": "Nota personale",
+      }, btns);
+      const noteWrap = $("div", { className: "note", hidden: true }, el);
+      const ta = $("textarea", { placeholder: "Nota personale (salvata sul dispositivo)…" }, noteWrap);
+      ta.value = state.notes[id] || "";
+      let noteSaveTimer;
+      ta.addEventListener("input", () => {
+        clearTimeout(noteSaveTimer);
+        noteSaveTimer = setTimeout(() => {
+          if (ta.value.trim()) state.notes[id] = ta.value;
+          else delete state.notes[id];
+          saveNotes();
+          noteBtn.classList.toggle("note-on", !!ta.value.trim());
+        }, 300);
+      });
+      noteBtn.addEventListener("click", () => {
+        noteWrap.hidden = !noteWrap.hidden;
+        if (!noteWrap.hidden) ta.focus();
+      });
+
+      cb.addEventListener("change", () => {
+        if (cb.checked) state.progress[id] = true;
+        else delete state.progress[id];
+        saveProgress();
+        el.classList.toggle("checked", cb.checked);
+        updateSection();
+        updateProgress();
+      });
+      if (cb.checked) el.classList.add("checked");
+
+      function updateSection() {
+        const done = items.filter(([iid]) => state.progress[iid]).length;
+        cnt.textContent = `${done}/${items.length}`;
+        cnt.style.color = done === items.length ? "var(--g)" : "";
+      }
+      updateSection();
+
+      rst.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        ev.stopPropagation();
+        items.forEach(([iid]) => delete state.progress[iid]);
+        saveProgress();
+        itemEls.forEach(e2 => {
+          const c = e2.querySelector('input[type=checkbox]');
+          if (c) { c.checked = false; e2.classList.remove("checked"); }
+        });
+        updateSection();
+        updateProgress();
+      });
+    });
+
+    sectionEls.push({ det, items, itemEls, secName, sum, cnt, rst });
+  });
+
+  // Collassa/espandi tutte
+  const toggleRow = $("div", { style: "display:flex;gap:8px;margin:8px 0" }, app);
+  const btnAllOpen = $text("button", "Espandi tutto", { style: "font-size:.85rem;padding:6px 12px;border-radius:999px;border:1px solid var(--l);background:var(--p);color:var(--a);cursor:pointer" }, toggleRow);
+  const btnAllClose = $text("button", "Collassa tutto", { style: "font-size:.85rem;padding:6px 12px;border-radius:999px;border:1px solid var(--l);background:var(--p);color:var(--a);cursor:pointer" }, toggleRow);
+  btnAllOpen.addEventListener("click", () => sectionEls.forEach(s => s.det.open = true));
+  btnAllClose.addEventListener("click", () => sectionEls.forEach(s => s.det.open = false));
+
+  // Ricerca: filtra item e nasconde sezioni vuote
+  search.addEventListener("input", () => {
+    const q = search.value.trim().toLowerCase();
+    sectionEls.forEach(sec => {
+      let visible = 0;
+      sec.itemEls.forEach(el => {
+        const match = !q || el.dataset.search.includes(q);
+        el.classList.toggle("hidden", !match);
+        if (match) visible++;
+      });
+      sec.det.classList.toggle("hidden", !!q && visible === 0);
+    });
+  });
+
+  updateProgress();
+
+  // service worker (registrazione difensiva)
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js").catch(() => { /* offline: ignoriamo */ });
+  }
+}
+
+/* ============================================================
+ * RENDERING: GUIDA
+ * ============================================================ */
+function renderGuide(app, page) {
+  clear(app);
+  const hd = $("header", {}, app);
+  const top = $("div", { className: "top" }, hd);
+  $text("a", "← Menu", { href: "#", className: "back" }, top);
+
+  $text("h1", page.t, {}, hd);
+  if (page.ref) $text("div", page.ref, { className: "sub" }, hd);
+
+  const searchWrap = $("div", {}, app);
+  const search = $("input", {
+    type: "search", className: "search",
+    placeholder: "Filtra questa pagina…",
+    "aria-label": "Filtra questa pagina",
+  }, searchWrap);
+
+  const contentWrap = $("div", {}, app);
+  const sectionEls = [];
+
+  page.s.forEach(([secName, items]) => {
+    const secTitle = $text("h2", secName, {}, contentWrap);
+    const secEls = [];
+    items.forEach(item => {
+      const [id, title, pageRef, body] = item;
+      const det = $("details", { className: "guide" }, contentWrap);
+      det.dataset.search = (title + " " + (body || "") + " " + (pageRef || "")).toLowerCase();
+      const sum = $("summary", {}, det);
+      $text("span", title, {}, sum);
+      if (pageRef) $text("span", `p. ${pageRef}`, { className: "ref" }, sum);
+      const bodyDiv = $("div", { className: "body" }, det);
+      if (body) $text("p", body, {}, bodyDiv);
+      (Store.images()[id] || []).forEach(u => $("img", { src: u, alt: "Comando" }, bodyDiv));
+      secEls.push(det);
+    });
+    sectionEls.push({ title: secTitle, els: secEls });
+  });
+
+  search.addEventListener("input", () => {
+    const q = search.value.trim().toLowerCase();
+    sectionEls.forEach(sec => {
+      let visible = 0;
+      sec.els.forEach(el => {
+        const match = !q || el.dataset.search.includes(q);
+        el.classList.toggle("hidden", !match);
+        if (match) visible++;
+      });
+      sec.title.classList.toggle("hidden", !!q && visible === 0);
+    });
+  });
+}
+
+/* ============================================================
+ * ROUTER
+ * ============================================================ */
+function render() {
+  const app = document.getElementById("app");
+  const hash = location.hash.slice(1);
+  const page = PAGES.find(p => p.id === hash);
+  scrollTo(0, 0);
+  refreshState();
+
+  if (!page) {
+    renderMenu(app);
+  } else if (isChecklist(page)) {
+    renderChecklist(app, page);
+  } else {
+    renderGuide(app, page);
+  }
+}
+
+addEventListener("hashchange", render);
+render();
+
+})();
+</script>
+</body>
+</html>
